@@ -1,35 +1,35 @@
 {
-  "lastRunAt": "2026-11-28T03:30:00Z",
+  "lastRunAt": "2026-11-29T03:30:00Z",
   "status": "success",
   "added": 3,
   "skipped": 0,
   "failed": 0,
-  "totalOnSite": 313,
-  "previousStructures": ["procedural", "comparison", "decision-tree"],
+  "totalOnSite": 316,
+  "previousStructures": ["checklist-first", "procedural", "comparison"],
   "lastArticles": [
     {
-      "slug": "protecting-hedges-from-frost-kent",
-      "title": "Protecting tender hedges from frost in Kent",
+      "slug": "ash-dieback-hedgerow-kent",
+      "title": "Ash dieback in Kent hedgerows: identification, assessment and what to do next",
+      "structure": "checklist-first",
+      "videoId": "qTDEa8DiAjo",
+      "channel": "Forestry Commission",
+      "datePublished": "2026-11-29"
+    },
+    {
+      "slug": "hedgerow-berries-winter-birds-kent",
+      "title": "Retaining hedgerow berries for winter birds in Kent",
       "structure": "procedural",
-      "videoId": "3nJ9IjRC5tE",
-      "channel": "Pots & Trowels",
-      "datePublished": "2026-11-28"
+      "videoId": "_UV3cUE5QDc",
+      "channel": "People's Trust for Endangered Species (PTES)",
+      "datePublished": "2026-11-29"
     },
     {
-      "slug": "hedge-allergy-hay-fever-kent",
-      "title": "Hedge plants and hay fever: high and low allergy species for Kent gardens",
+      "slug": "hedgerow-management-regulations-2024-kent",
+      "title": "Management of Hedgerows (England) Regulations 2024: a guide for Kent",
       "structure": "comparison",
-      "videoId": "HaiwL5SVc28",
-      "channel": "Royal Horticultural Society",
-      "datePublished": "2026-11-28"
-    },
-    {
-      "slug": "hedgerow-environmental-benefits-kent",
-      "title": "Environmental benefits of hedgerows in Kent: carbon, wildlife and water",
-      "structure": "decision-tree",
-      "videoId": "VNL1cQjepA0",
-      "channel": "UK Centre for Ecology & Hydrology (UKCEH)",
-      "datePublished": "2026-11-28"
+      "videoId": "McxE2Cfza-U",
+      "channel": "CPRE Hampshire / People's Trust for Endangered Species",
+      "datePublished": "2026-11-29"
     }
   ],
   "lastAuditAt": "2026-11-28T08:00:00Z",
