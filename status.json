@@ -20,8 +20,8 @@
       "datePublished": "2026-11-30"
     }
   ],
-  "lastAuditAt": "2026-11-29T08:00:00Z",
+  "lastAuditAt": "2026-11-30T08:00:00Z",
   "auditStatus": "issues",
-  "issueCount": 3,
-  "note": "1 article added 30 Nov (procedural, wildlife/planting). Only 1 article this run: 2 candidate videos skipped (channel unverifiable or no ID found). Carry-forward issues unchanged: (1) 10 broken relative links across 7 pages pointing to non-existent articles; (2) YouTube verification blocked by proxy (103 URLs + today's new video unchecked, carry forward); (3) TEMPLATES/how-to.md missing 'pests' category (category works on site, doc out of date)."
+  "issueCount": 2,
+  "note": "30 Nov audit: 1 auto-fix (sitemap how-to index lastmod updated to 2026-11-30). All SEO, theme-color, canonical, BreadcrumbList, em-dash, filler-word checks clean across 347 pages. 2 carry-forward needs-review: (1) 10 broken relative links across 7 pages (unchanged from prior audits); (2) YouTube verification blocked by proxy (318 embeds unchecked). New article creating-wildlife-friendly-hedge-kent fully compliant."
 }
