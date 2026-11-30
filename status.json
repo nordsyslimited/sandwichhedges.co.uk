@@ -1,39 +1,27 @@
 {
-  "lastRunAt": "2026-11-29T03:30:00Z",
+  "lastRunAt": "2026-11-30T03:30:00Z",
   "status": "success",
-  "added": 3,
-  "skipped": 0,
+  "added": 1,
+  "skipped": 2,
   "failed": 0,
-  "totalOnSite": 316,
-  "previousStructures": ["checklist-first", "procedural", "comparison"],
+  "totalOnSite": 317,
+  "previousStructures": [
+    "procedural",
+    "comparison",
+    "procedural"
+  ],
   "lastArticles": [
     {
-      "slug": "ash-dieback-hedgerow-kent",
-      "title": "Ash dieback in Kent hedgerows: identification, assessment and what to do next",
-      "structure": "checklist-first",
-      "videoId": "qTDEa8DiAjo",
-      "channel": "Forestry Commission",
-      "datePublished": "2026-11-29"
-    },
-    {
-      "slug": "hedgerow-berries-winter-birds-kent",
-      "title": "Retaining hedgerow berries for winter birds in Kent",
+      "slug": "creating-wildlife-friendly-hedge-kent",
+      "title": "How to create a wildlife-friendly hedge in East Kent",
       "structure": "procedural",
-      "videoId": "_UV3cUE5QDc",
-      "channel": "People's Trust for Endangered Species (PTES)",
-      "datePublished": "2026-11-29"
-    },
-    {
-      "slug": "hedgerow-management-regulations-2024-kent",
-      "title": "Management of Hedgerows (England) Regulations 2024: a guide for Kent",
-      "structure": "comparison",
-      "videoId": "McxE2Cfza-U",
-      "channel": "CPRE Hampshire / People's Trust for Endangered Species",
-      "datePublished": "2026-11-29"
+      "videoId": "nIsmxMMF4Hg",
+      "channel": "John Horsey Horticulture",
+      "datePublished": "2026-11-30"
     }
   ],
   "lastAuditAt": "2026-11-29T08:00:00Z",
   "auditStatus": "issues",
   "issueCount": 3,
-  "note": "No auto-fixes needed. 3 needs-review carried forward: (1) 10 broken relative links across 7 pages pointing to non-existent articles; (2) YouTube verification blocked by proxy (103 URLs unchecked, carry forward); (3) TEMPLATES/how-to.md missing 'pests' category (category works on site, doc out of date). 3 new articles (29 Nov) all pass SEO, schema and WCA checks."
+  "note": "1 article added 30 Nov (procedural, wildlife/planting). Only 1 article this run: 2 candidate videos skipped (channel unverifiable or no ID found). Carry-forward issues unchanged: (1) 10 broken relative links across 7 pages pointing to non-existent articles; (2) YouTube verification blocked by proxy (103 URLs + today's new video unchecked, carry forward); (3) TEMPLATES/how-to.md missing 'pests' category (category works on site, doc out of date)."
 }
