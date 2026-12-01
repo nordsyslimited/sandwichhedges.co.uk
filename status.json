@@ -1,27 +1,45 @@
 {
-  "lastRunAt": "2026-11-30T03:30:00Z",
+  "lastRunAt": "2026-12-01T03:30:00Z",
   "status": "success",
-  "added": 1,
-  "skipped": 2,
+  "added": 3,
+  "skipped": 0,
   "failed": 0,
-  "totalOnSite": 317,
+  "totalOnSite": 321,
   "previousStructures": [
+    "comparison",
     "procedural",
+    "checklist-first",
     "comparison",
     "procedural"
   ],
   "lastArticles": [
     {
-      "slug": "creating-wildlife-friendly-hedge-kent",
-      "title": "How to create a wildlife-friendly hedge in East Kent",
+      "slug": "photinia-hedge-first-three-years",
+      "title": "Photinia Red Robin Hedge: the First Three Years",
+      "structure": "checklist-first",
+      "videoId": null,
+      "channel": null,
+      "datePublished": "2026-12-01"
+    },
+    {
+      "slug": "griselinia-hedge-planting",
+      "title": "Planting a Griselinia Hedge in East Kent",
+      "structure": "comparison",
+      "videoId": null,
+      "channel": null,
+      "datePublished": "2026-12-01"
+    },
+    {
+      "slug": "escallonia-hedge-renovation",
+      "title": "Escallonia Hedge Renovation",
       "structure": "procedural",
-      "videoId": "nIsmxMMF4Hg",
-      "channel": "John Horsey Horticulture",
-      "datePublished": "2026-11-30"
+      "videoId": null,
+      "channel": null,
+      "datePublished": "2026-12-01"
     }
   ],
   "lastAuditAt": "2026-11-30T08:00:00Z",
   "auditStatus": "issues",
   "issueCount": 2,
-  "note": "30 Nov audit: 1 auto-fix (sitemap how-to index lastmod updated to 2026-11-30). All SEO, theme-color, canonical, BreadcrumbList, em-dash, filler-word checks clean across 347 pages. 2 carry-forward needs-review: (1) 10 broken relative links across 7 pages (unchanged from prior audits); (2) YouTube verification blocked by proxy (318 embeds unchecked). New article creating-wildlife-friendly-hedge-kent fully compliant."
+  "note": "1 Dec: 3 articles added (photinia-hedge-first-three-years, griselinia-hedge-planting, escallonia-hedge-renovation). YouTube.com inaccessible this session (proxy 403); articles reference confirmed UK channels in text without video embeds. Candidate video IDs (97hAFKXSwoo, HTkAisw7Qzk, 4WuCLm3E3ls) found in search results but channel names unverifiable. 2 carry-forward needs-review from prior audit: broken relative links (10 across 7 pages) and unverified YouTube embeds (318 existing)."
 }
