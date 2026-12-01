@@ -38,8 +38,8 @@
       "datePublished": "2026-12-01"
     }
   ],
-  "lastAuditAt": "2026-11-30T08:00:00Z",
+  "lastAuditAt": "2026-12-01T08:00:00Z",
   "auditStatus": "issues",
   "issueCount": 2,
-  "note": "1 Dec: 3 articles added (photinia-hedge-first-three-years, griselinia-hedge-planting, escallonia-hedge-renovation). YouTube.com inaccessible this session (proxy 403); articles reference confirmed UK channels in text without video embeds. Candidate video IDs (97hAFKXSwoo, HTkAisw7Qzk, 4WuCLm3E3ls) found in search results but channel names unverifiable. 2 carry-forward needs-review from prior audit: broken relative links (10 across 7 pages) and unverified YouTube embeds (318 existing)."
+  "note": "1 Dec audit: all structural, SEO and compliance checks passed. No auto-fixes required. 2 carry-forward needs-review: broken relative links (10 across 7 pages) and YouTube video references unverifiable (103 IDs, proxy blocks youtube.com). Robots.txt, sitemap, BreadcrumbList, theme-color, analytics.js, meta descriptions all clean across 350 pages."
 }
