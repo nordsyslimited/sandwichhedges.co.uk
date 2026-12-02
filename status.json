@@ -39,8 +39,8 @@
       "datePublished": "2026-12-02"
     }
   ],
-  "lastAuditAt": "2026-12-01T08:00:00Z",
+  "lastAuditAt": "2026-12-02T08:00:00Z",
   "auditStatus": "issues",
-  "issueCount": 2,
-  "note": "2 Dec run: 3 articles added (procedural, comparison, checklist-first). 2 carry-forward needs-review: broken relative links (10 across 7 pages) and YouTube video references unverifiable (103 IDs, proxy blocks youtube.com). Garden Ninja video _Dc3B2I7bu4 reference in large-leaf-hedge-cutting verified via channel-authority check (~78k subscribers from web search). Click-to-play button used, not iframe."
+  "issueCount": 4,
+  "note": "2 Dec audit: 353 pages, all structural checks pass, no auto-fixes needed. 4 needs-review: (1) CRITICAL branch jet/add-ga4-tag would add banned GA4 — do not merge, recommend deleting; (2) 4 stale open PRs (#1 #12 #13 #14) need review/close; (3) broken internal links (12 unique across 8 pages, 2 new from large-leaf-hedge-cutting.html); (4) YouTube video check blocked by proxy (103 URLs)."
 }
