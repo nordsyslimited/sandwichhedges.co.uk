@@ -1,45 +1,46 @@
 {
-  "lastRunAt": "2026-12-01T03:30:00Z",
+  "lastRunAt": "2026-12-02T03:30:00Z",
   "status": "success",
   "added": 3,
   "skipped": 0,
   "failed": 0,
-  "totalOnSite": 321,
+  "totalOnSite": 324,
   "previousStructures": [
-    "comparison",
-    "procedural",
     "checklist-first",
     "comparison",
-    "procedural"
+    "procedural",
+    "procedural",
+    "comparison",
+    "checklist-first"
   ],
   "lastArticles": [
     {
-      "slug": "photinia-hedge-first-three-years",
-      "title": "Photinia Red Robin Hedge: the First Three Years",
-      "structure": "checklist-first",
-      "videoId": null,
-      "channel": null,
-      "datePublished": "2026-12-01"
-    },
-    {
-      "slug": "griselinia-hedge-planting",
-      "title": "Planting a Griselinia Hedge in East Kent",
-      "structure": "comparison",
-      "videoId": null,
-      "channel": null,
-      "datePublished": "2026-12-01"
-    },
-    {
-      "slug": "escallonia-hedge-renovation",
-      "title": "Escallonia Hedge Renovation",
+      "slug": "crabapple-hedge-kent",
+      "title": "Crabapple Hedge Planting and Care in East Kent",
       "structure": "procedural",
       "videoId": null,
       "channel": null,
-      "datePublished": "2026-12-01"
+      "datePublished": "2026-12-02"
+    },
+    {
+      "slug": "large-leaf-hedge-cutting",
+      "title": "Large-Leaf Hedges: Secateurs or Hedge Trimmer?",
+      "structure": "comparison",
+      "videoId": "_Dc3B2I7bu4",
+      "channel": "Garden Ninja (Lee Burkhill, ~78k subscribers)",
+      "datePublished": "2026-12-02"
+    },
+    {
+      "slug": "buckthorn-native-hedgerow-kent",
+      "title": "Common Buckthorn in a Kent Native Hedgerow",
+      "structure": "checklist-first",
+      "videoId": null,
+      "channel": null,
+      "datePublished": "2026-12-02"
     }
   ],
   "lastAuditAt": "2026-12-01T08:00:00Z",
   "auditStatus": "issues",
   "issueCount": 2,
-  "note": "1 Dec audit: all structural, SEO and compliance checks passed. No auto-fixes required. 2 carry-forward needs-review: broken relative links (10 across 7 pages) and YouTube video references unverifiable (103 IDs, proxy blocks youtube.com). Robots.txt, sitemap, BreadcrumbList, theme-color, analytics.js, meta descriptions all clean across 350 pages."
+  "note": "2 Dec run: 3 articles added (procedural, comparison, checklist-first). 2 carry-forward needs-review: broken relative links (10 across 7 pages) and YouTube video references unverifiable (103 IDs, proxy blocks youtube.com). Garden Ninja video _Dc3B2I7bu4 reference in large-leaf-hedge-cutting verified via channel-authority check (~78k subscribers from web search). Click-to-play button used, not iframe."
 }
