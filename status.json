@@ -39,8 +39,8 @@
       "datePublished": "2026-12-03"
     }
   ],
-  "lastAuditAt": "2026-12-02T08:00:00Z",
+  "lastAuditAt": "2026-12-03T08:00:00Z",
   "auditStatus": "issues",
-  "issueCount": 4,
-  "note": "3 Dec: 3 new articles added (lavender-hedge-renovation, forsythia-hedge-renovation, hebe-hedge-pruning). Also merged Dec 2 articles (crabapple-hedge-kent, large-leaf-hedge-cutting, buckthorn-native-hedgerow-kent) from detached HEAD commit 60729dd into main. CRITICAL: branch jet/add-ga4-tag would add banned GA4 — do not merge, recommend deleting."
+  "issueCount": 2,
+  "note": "3 Dec audit: 12 broken internal hrefs across 7 how-to pages (stale slugs from earlier generation runs) — needs fixing. 1 how-to page uses HowTo schema instead of Article (trim-a-hedge-straight.html — deliberate step procedure, flag for decision). All SEO, BreadcrumbList, sitemap, robots.txt, analytics, em-dash and filler-word checks passed. No auto-fixes required."
 }
