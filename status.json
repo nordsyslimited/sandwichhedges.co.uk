@@ -1,46 +1,46 @@
 {
-  "lastRunAt": "2026-12-02T03:30:00Z",
+  "lastRunAt": "2026-12-03T03:30:00Z",
   "status": "success",
   "added": 3,
   "skipped": 0,
   "failed": 0,
-  "totalOnSite": 324,
+  "totalOnSite": 327,
   "previousStructures": [
+    "procedural",
+    "comparison",
     "checklist-first",
     "comparison",
     "procedural",
-    "procedural",
-    "comparison",
     "checklist-first"
   ],
   "lastArticles": [
     {
-      "slug": "crabapple-hedge-kent",
-      "title": "Crabapple Hedge Planting and Care in East Kent",
+      "slug": "lavender-hedge-renovation",
+      "title": "Lavender Hedge Renovation: Light Trim or Hard Cut?",
+      "structure": "comparison",
+      "videoId": null,
+      "channel": null,
+      "datePublished": "2026-12-03"
+    },
+    {
+      "slug": "forsythia-hedge-renovation",
+      "title": "How to Renovate an Overgrown Forsythia Hedge",
       "structure": "procedural",
       "videoId": null,
       "channel": null,
-      "datePublished": "2026-12-02"
+      "datePublished": "2026-12-03"
     },
     {
-      "slug": "large-leaf-hedge-cutting",
-      "title": "Large-Leaf Hedges: Secateurs or Hedge Trimmer?",
-      "structure": "comparison",
-      "videoId": "_Dc3B2I7bu4",
-      "channel": "Garden Ninja (Lee Burkhill, ~78k subscribers)",
-      "datePublished": "2026-12-02"
-    },
-    {
-      "slug": "buckthorn-native-hedgerow-kent",
-      "title": "Common Buckthorn in a Kent Native Hedgerow",
+      "slug": "hebe-hedge-pruning",
+      "title": "Hebe Hedge Pruning: Signs to Look For and When to Cut",
       "structure": "checklist-first",
       "videoId": null,
       "channel": null,
-      "datePublished": "2026-12-02"
+      "datePublished": "2026-12-03"
     }
   ],
   "lastAuditAt": "2026-12-02T08:00:00Z",
   "auditStatus": "issues",
   "issueCount": 4,
-  "note": "2 Dec audit: 353 pages, all structural checks pass, no auto-fixes needed. 4 needs-review: (1) CRITICAL branch jet/add-ga4-tag would add banned GA4 — do not merge, recommend deleting; (2) 4 stale open PRs (#1 #12 #13 #14) need review/close; (3) broken internal links (12 unique across 8 pages, 2 new from large-leaf-hedge-cutting.html); (4) YouTube video check blocked by proxy (103 URLs)."
+  "note": "3 Dec: 3 new articles added (lavender-hedge-renovation, forsythia-hedge-renovation, hebe-hedge-pruning). Also merged Dec 2 articles (crabapple-hedge-kent, large-leaf-hedge-cutting, buckthorn-native-hedgerow-kent) from detached HEAD commit 60729dd into main. CRITICAL: branch jet/add-ga4-tag would add banned GA4 — do not merge, recommend deleting."
 }
