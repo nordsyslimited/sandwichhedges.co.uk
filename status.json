@@ -41,8 +41,8 @@
       "datePublished": "2026-12-04"
     }
   ],
-  "lastAuditAt": "2026-12-03T08:00:00Z",
+  "lastAuditAt": "2026-12-04T08:00:00Z",
   "auditStatus": "issues",
-  "issueCount": 2,
-  "note": "3 Dec audit: 12 broken internal hrefs across 7 how-to pages (stale slugs from earlier generation runs) — needs fixing. 1 how-to page uses HowTo schema instead of Article (trim-a-hedge-straight.html — deliberate step procedure, flag for decision). All SEO, BreadcrumbList, sitemap, robots.txt, analytics, em-dash and filler-word checks passed. No auto-fixes required."
+  "issueCount": 4,
+  "note": "4 Dec audit: 14 broken internal hrefs (12 carried, 2 new from hedge-trimming-time-estimates); 103 YouTube watch links unverified (network proxy blocks YouTube); trim-a-hedge-straight HowTo schema decision pending; wasp-nests-in-hedges.html missing WCA-1981 nesting callout. Auto-fixed: 4 filler-word occurrences (leverage x2, robust x2) across 3 how-to pages."
 }
