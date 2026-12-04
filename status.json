@@ -1,42 +1,44 @@
 {
-  "lastRunAt": "2026-12-03T03:30:00Z",
+  "lastRunAt": "2026-12-04T03:30:00Z",
   "status": "success",
   "added": 3,
   "skipped": 0,
   "failed": 0,
-  "totalOnSite": 327,
+  "totalOnSite": 330,
   "previousStructures": [
-    "procedural",
     "comparison",
     "checklist-first",
     "comparison",
     "procedural",
-    "checklist-first"
+    "checklist-first",
+    "checklist-first",
+    "procedural",
+    "decision-tree"
   ],
   "lastArticles": [
     {
-      "slug": "lavender-hedge-renovation",
-      "title": "Lavender Hedge Renovation: Light Trim or Hard Cut?",
-      "structure": "comparison",
-      "videoId": null,
-      "channel": null,
-      "datePublished": "2026-12-03"
-    },
-    {
-      "slug": "forsythia-hedge-renovation",
-      "title": "How to Renovate an Overgrown Forsythia Hedge",
-      "structure": "procedural",
-      "videoId": null,
-      "channel": null,
-      "datePublished": "2026-12-03"
-    },
-    {
-      "slug": "hebe-hedge-pruning",
-      "title": "Hebe Hedge Pruning: Signs to Look For and When to Cut",
+      "slug": "hedge-trimming-time-estimates",
+      "title": "How Long Does Hedge Trimming Take? Time Estimates by Hedge Type",
       "structure": "checklist-first",
+      "videoId": "_Dc3B2I7bu4",
+      "channel": "Garden Ninja",
+      "datePublished": "2026-12-04"
+    },
+    {
+      "slug": "winter-hedge-renovation-guide",
+      "title": "Winter Hedge Renovation: When and How to Cut Back Dormant Deciduous Hedges",
+      "structure": "procedural",
+      "videoId": "eCuT_Cx_dao",
+      "channel": "National Trust",
+      "datePublished": "2026-12-04"
+    },
+    {
+      "slug": "phytophthora-hedge-kent",
+      "title": "Phytophthora Root Rot in Hedges: Diagnosis and What to Do in Kent",
+      "structure": "decision-tree",
       "videoId": null,
       "channel": null,
-      "datePublished": "2026-12-03"
+      "datePublished": "2026-12-04"
     }
   ],
   "lastAuditAt": "2026-12-03T08:00:00Z",
