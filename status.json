@@ -48,8 +48,8 @@
       "datePublished": "2026-12-06"
     }
   ],
-  "lastAuditAt": "2026-12-05T08:00:00Z",
+  "lastAuditAt": "2026-12-06T08:15:00Z",
   "auditStatus": "issues",
   "issueCount": 3,
-  "note": "5 Dec audit: 16 broken internal hrefs (14 carried from 4 Dec; 2 ../services/ nav links in amelanchier + cotinus pages with old template); 69 embedded video IDs unverified (YouTube proxy restriction, same as yesterday); beech-hedge-winter-leaves.html has cutting timing section without WCA-1981 callout (editorial decision needed). Auto-fixed: robust -> resilient in phytophthora-hedge-kent.html JSON-LD FAQ. All other checks clean: robots, sitemap, SEO meta, JSON-LD, em-dashes, filler words, US spellings, process wording."
+  "note": "6 Dec audit: 10 pages with 17 broken internal link targets (3 new from today's mixed-species-hedge-kent.html: new-hedge-first-year-care, best-hedge-species-kent, planting-a-hedge-kent); 103 YouTube video IDs unverifiable (proxy restriction, ongoing); 5 pages missing WCA-1981 nesting callout (beech-hedge-winter-leaves carry-over + composting-hedge-trimmings, feeding-hedges, hedge-aphids-treatment, hedge-boundary-ownership, editorial decision needed). No auto-fixes: robots, SEO meta, sitemap, BreadcrumbList, em-dashes, filler, US spellings all clean."
 }
