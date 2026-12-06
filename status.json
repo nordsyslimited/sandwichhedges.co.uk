@@ -1,48 +1,51 @@
 {
-  "lastRunAt": "2026-12-05T03:30:00Z",
+  "lastRunAt": "2026-12-06T03:30:00Z",
   "status": "success",
   "added": 3,
   "skipped": 0,
   "failed": 0,
-  "totalOnSite": 333,
+  "totalOnSite": 336,
   "previousStructures": [
     "checklist-first",
     "comparison",
     "procedural",
     "checklist-first",
+    "procedural",
+    "decision-tree",
+    "decision-tree",
+    "procedural",
     "comparison",
+    "decision-tree",
     "procedural",
+    "comparison",
     "checklist-first",
-    "procedural",
-    "decision-tree",
-    "decision-tree",
     "procedural",
     "comparison"
   ],
   "lastArticles": [
     {
-      "slug": "knotweed-near-hedges-kent",
-      "title": "Japanese Knotweed Near Your Hedge in Kent: Identification and Legal Obligations",
-      "structure": "decision-tree",
-      "videoId": null,
-      "channel": null,
-      "datePublished": "2026-12-05"
+      "slug": "front-garden-hedge-care",
+      "title": "Front Garden Hedge Care in East Kent: Pavement Rules, Sight Lines and Seasonal Upkeep",
+      "structure": "checklist-first",
+      "videoId": "6UzwBuWRKeU",
+      "channel": "Gardening with Alan Titchmarsh",
+      "datePublished": "2026-12-06"
     },
     {
-      "slug": "replacing-fence-with-hedge-kent",
-      "title": "Replacing a Garden Fence with a Hedge in Kent: Planning, Preparation and Planting Guide",
+      "slug": "tall-hedge-management-kent",
+      "title": "Managing Tall Boundary Hedges in Kent: Timing, Safety and When to Call a Professional",
       "structure": "procedural",
-      "videoId": "1TNhzMjco2c",
-      "channel": "Garden Ninja",
-      "datePublished": "2026-12-05"
+      "videoId": "vvfoJIsVP1o",
+      "channel": "Gardening with Alan Titchmarsh",
+      "datePublished": "2026-12-06"
     },
     {
-      "slug": "hedge-solar-panel-shading",
-      "title": "Hedges and Solar Panels: Managing Shade from Boundary Hedging",
+      "slug": "mixed-species-hedge-kent",
+      "title": "Mixed Species Hedge vs Single Species Hedge in Kent: Which Suits Your Garden?",
       "structure": "comparison",
       "videoId": null,
       "channel": null,
-      "datePublished": "2026-12-05"
+      "datePublished": "2026-12-06"
     }
   ],
   "lastAuditAt": "2026-12-05T08:00:00Z",
