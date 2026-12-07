@@ -53,8 +53,8 @@
       "datePublished": "2026-12-07"
     }
   ],
-  "lastAuditAt": "2026-12-06T08:15:00Z",
+  "lastAuditAt": "2026-12-07T08:00:00Z",
   "auditStatus": "issues",
   "issueCount": 3,
-  "note": "6 Dec audit: 10 pages with 17 broken internal link targets (3 new from today's mixed-species-hedge-kent.html: new-hedge-first-year-care, best-hedge-species-kent, planting-a-hedge-kent); 103 YouTube video IDs unverifiable (proxy restriction, ongoing); 5 pages missing WCA-1981 nesting callout (beech-hedge-winter-leaves carry-over + composting-hedge-trimmings, feeding-hedges, hedge-aphids-treatment, hedge-boundary-ownership, editorial decision needed). No auto-fixes: robots, SEO meta, sitemap, BreadcrumbList, em-dashes, filler, US spellings all clean."
+  "note": "7 Dec audit: 1 auto-fix (sitemap lastmod how-to/ updated 2026-11-30 → 2026-12-07). Open: 10 pages with 17 broken internal links (unchanged, no new); 103 YouTube IDs unverifiable (proxy restriction, ongoing); 2 pages still missing WCA-1981 nesting callout (feeding-hedges, hedge-aphids-treatment — 3 of 5 prior items now resolved). All SEO meta, robots, BreadcrumbList, em-dashes, filler, analytics clean."
 }
