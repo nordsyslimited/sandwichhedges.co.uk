@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-06T03:30:00Z",
+  "lastRunAt": "2026-12-07T03:30:00Z",
   "status": "success",
   "added": 3,
   "skipped": 0,
   "failed": 0,
-  "totalOnSite": 336,
+  "totalOnSite": 339,
   "previousStructures": [
-    "checklist-first",
     "comparison",
     "procedural",
     "checklist-first",
@@ -20,32 +19,38 @@
     "comparison",
     "checklist-first",
     "procedural",
-    "comparison"
+    "comparison",
+    "checklist-first",
+    "procedural",
+    "comparison",
+    "procedural",
+    "checklist-first",
+    "decision-tree"
   ],
   "lastArticles": [
     {
-      "slug": "front-garden-hedge-care",
-      "title": "Front Garden Hedge Care in East Kent: Pavement Rules, Sight Lines and Seasonal Upkeep",
-      "structure": "checklist-first",
-      "videoId": "6UzwBuWRKeU",
-      "channel": "Gardening with Alan Titchmarsh",
-      "datePublished": "2026-12-06"
-    },
-    {
-      "slug": "tall-hedge-management-kent",
-      "title": "Managing Tall Boundary Hedges in Kent: Timing, Safety and When to Call a Professional",
+      "slug": "leylandii-annual-maintenance",
+      "title": "Leylandii Annual Care Calendar: When and How to Trim Each Year",
       "structure": "procedural",
-      "videoId": "vvfoJIsVP1o",
-      "channel": "Gardening with Alan Titchmarsh",
-      "datePublished": "2026-12-06"
+      "videoId": "N_XCjAMJ6ck",
+      "channel": "Lewis Garden Services Ltd",
+      "datePublished": "2026-12-07"
     },
     {
-      "slug": "mixed-species-hedge-kent",
-      "title": "Mixed Species Hedge vs Single Species Hedge in Kent: Which Suits Your Garden?",
-      "structure": "comparison",
-      "videoId": null,
-      "channel": null,
-      "datePublished": "2026-12-06"
+      "slug": "hard-to-reach-hedge-trimming",
+      "title": "Trimming Hedges in Difficult Positions: A Practical Checklist",
+      "structure": "checklist-first",
+      "videoId": "7fg2_LzH12E",
+      "channel": "Lewis Garden Services Ltd",
+      "datePublished": "2026-12-07"
+    },
+    {
+      "slug": "elaeagnus-hedge-renovation",
+      "title": "Elaeagnus Hedge Renovation: How Hard to Cut and When",
+      "structure": "decision-tree",
+      "videoId": "i5mdCy1ea58",
+      "channel": "Lewis Garden Services Ltd",
+      "datePublished": "2026-12-07"
     }
   ],
   "lastAuditAt": "2026-12-06T08:15:00Z",
