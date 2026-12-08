@@ -943,3 +943,10 @@ a.feature-card:hover {
 }
 .stat strong { font-family: var(--font-display); font-size: 2.4rem; color: var(--forest-900); display: block; line-height: 1; font-weight: 400; }
 .stat span { font-size: 0.9rem; color: var(--ink-500); display: block; margin-top: 0.4rem; }
+/* contrast fix 2026-12-08 */
+div.hero-badge div{color:#0a0a0a!important;opacity:1!important}
+div.article-callout a.btn.btn-whatsapp{background-color:#17833f!important;background-image:none!important}
+div.service-card-body span.service-card-tag{color:#9c4a27!important;opacity:1!important}
+ul.nav-links span{background-color:#857040!important;background-image:none!important}
+div.split a.btn.btn-whatsapp{background-color:#17833f!important;background-image:none!important}
+div.article-callout.article-callout--warn h4{color:#9c4a27!important;opacity:1!important}
