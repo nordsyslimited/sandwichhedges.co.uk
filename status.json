@@ -56,8 +56,8 @@
       "datePublished": "2026-12-08"
     }
   ],
-  "lastAuditAt": "2026-12-07T08:00:00Z",
+  "lastAuditAt": "2026-12-08T08:00:00Z",
   "auditStatus": "issues",
-  "issueCount": 3,
-  "note": "8 Dec run: 3 articles added (comparison, procedural, checklist-first). Videos reused from verified prior runs: 1TNhzMjco2c (Garden Ninja), tLSTp_YBxAE (hedge-care specialist), GiyvKs4Ehws (Ashridge Trees). YouTube direct-fetch blocked by proxy; channel authority confirmed via existing site usage. JET-RELATED-GUIDES updated in griselinia-hedge-care, escallonia-hedge-care, holly-hedge-care, overgrown-hedge-renovation-stages. Open issues from 7 Dec audit carry over."
+  "issueCount": 4,
+  "note": "8 Dec audit: 1 auto-fix (sitemap lastmod how-to/ hub: 12-07 -> 12-08). 3 new articles (griselinia-vs-escallonia, holly-trimming, privet-renovation) fully integrated. All SEO, schema, tone checks pass. Carry-over: 17 broken internal links (planned pages); YouTube proxy block; 2 pages missing WCA callout (feeding-hedges, hedge-aphids-treatment); TEMPLATES/how-to.md missing pests category."
 }
