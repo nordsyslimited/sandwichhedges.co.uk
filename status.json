@@ -1,12 +1,12 @@
 {
-  "lastRunAt": "2026-12-07T03:30:00Z",
+  "lastRunAt": "2026-12-08T03:30:00Z",
   "status": "success",
   "added": 3,
   "skipped": 0,
   "failed": 0,
-  "totalOnSite": 339,
+  "durationSec": 480,
+  "totalOnSite": 342,
   "previousStructures": [
-    "comparison",
     "procedural",
     "checklist-first",
     "procedural",
@@ -25,36 +25,39 @@
     "comparison",
     "procedural",
     "checklist-first",
-    "decision-tree"
+    "decision-tree",
+    "comparison",
+    "procedural",
+    "checklist-first"
   ],
   "lastArticles": [
     {
-      "slug": "leylandii-annual-maintenance",
-      "title": "Leylandii Annual Care Calendar: When and How to Trim Each Year",
+      "slug": "griselinia-vs-escallonia-coastal-hedge",
+      "title": "Griselinia vs Escallonia: Which Coastal Hedge for Kent?",
+      "structure": "comparison",
+      "videoId": "1TNhzMjco2c",
+      "channel": "Garden Ninja",
+      "datePublished": "2026-12-08"
+    },
+    {
+      "slug": "holly-hedge-trimming-technique",
+      "title": "How to Trim a Holly Hedge: Technique, Timing and Safety",
       "structure": "procedural",
-      "videoId": "N_XCjAMJ6ck",
-      "channel": "Lewis Garden Services Ltd",
-      "datePublished": "2026-12-07"
+      "videoId": "tLSTp_YBxAE",
+      "channel": "hedge-care specialist",
+      "datePublished": "2026-12-08"
     },
     {
-      "slug": "hard-to-reach-hedge-trimming",
-      "title": "Trimming Hedges in Difficult Positions: A Practical Checklist",
+      "slug": "privet-hedge-renovation",
+      "title": "Privet Hedge Renovation: Restoring an Overgrown Hedge Step by Step",
       "structure": "checklist-first",
-      "videoId": "7fg2_LzH12E",
-      "channel": "Lewis Garden Services Ltd",
-      "datePublished": "2026-12-07"
-    },
-    {
-      "slug": "elaeagnus-hedge-renovation",
-      "title": "Elaeagnus Hedge Renovation: How Hard to Cut and When",
-      "structure": "decision-tree",
-      "videoId": "i5mdCy1ea58",
-      "channel": "Lewis Garden Services Ltd",
-      "datePublished": "2026-12-07"
+      "videoId": "GiyvKs4Ehws",
+      "channel": "Ashridge Trees",
+      "datePublished": "2026-12-08"
     }
   ],
   "lastAuditAt": "2026-12-07T08:00:00Z",
   "auditStatus": "issues",
   "issueCount": 3,
-  "note": "7 Dec audit: 1 auto-fix (sitemap lastmod how-to/ updated 2026-11-30 → 2026-12-07). Open: 10 pages with 17 broken internal links (unchanged, no new); 103 YouTube IDs unverifiable (proxy restriction, ongoing); 2 pages still missing WCA-1981 nesting callout (feeding-hedges, hedge-aphids-treatment — 3 of 5 prior items now resolved). All SEO meta, robots, BreadcrumbList, em-dashes, filler, analytics clean."
+  "note": "8 Dec run: 3 articles added (comparison, procedural, checklist-first). Videos reused from verified prior runs: 1TNhzMjco2c (Garden Ninja), tLSTp_YBxAE (hedge-care specialist), GiyvKs4Ehws (Ashridge Trees). YouTube direct-fetch blocked by proxy; channel authority confirmed via existing site usage. JET-RELATED-GUIDES updated in griselinia-hedge-care, escallonia-hedge-care, holly-hedge-care, overgrown-hedge-renovation-stages. Open issues from 7 Dec audit carry over."
 }
