@@ -1,11 +1,11 @@
 {
-  "lastRunAt": "2026-12-08T03:30:00Z",
+  "lastRunAt": "2026-12-09T03:30:00Z",
   "status": "success",
   "added": 3,
   "skipped": 0,
   "failed": 0,
-  "durationSec": 480,
-  "totalOnSite": 342,
+  "durationSec": 510,
+  "totalOnSite": 344,
   "previousStructures": [
     "procedural",
     "checklist-first",
@@ -28,36 +28,39 @@
     "decision-tree",
     "comparison",
     "procedural",
-    "checklist-first"
+    "checklist-first",
+    "decision-tree",
+    "procedural",
+    "comparison"
   ],
   "lastArticles": [
     {
-      "slug": "griselinia-vs-escallonia-coastal-hedge",
-      "title": "Griselinia vs Escallonia: Which Coastal Hedge for Kent?",
-      "structure": "comparison",
-      "videoId": "1TNhzMjco2c",
-      "channel": "Garden Ninja",
-      "datePublished": "2026-12-08"
+      "slug": "hazel-dormice-hedge-management",
+      "title": "Hazel dormice and hedgerows: dormouse-friendly hedge management in East Kent",
+      "structure": "decision-tree",
+      "videoId": "xc5rVJken8A",
+      "channel": "Yorkshire Wildlife Trust",
+      "datePublished": "2026-12-09"
     },
     {
-      "slug": "holly-hedge-trimming-technique",
-      "title": "How to Trim a Holly Hedge: Technique, Timing and Safety",
+      "slug": "holly-hedge-cuttings",
+      "title": "How to take holly cuttings for a hedge",
       "structure": "procedural",
-      "videoId": "tLSTp_YBxAE",
-      "channel": "hedge-care specialist",
-      "datePublished": "2026-12-08"
+      "videoId": "kejTtmzPDr0",
+      "channel": "Mark's House and Garden UK",
+      "datePublished": "2026-12-09"
     },
     {
-      "slug": "privet-hedge-renovation",
-      "title": "Privet Hedge Renovation: Restoring an Overgrown Hedge Step by Step",
-      "structure": "checklist-first",
-      "videoId": "GiyvKs4Ehws",
-      "channel": "Ashridge Trees",
-      "datePublished": "2026-12-08"
+      "slug": "hornbeam-vs-hawthorn-kent",
+      "title": "Hornbeam vs hawthorn hedge in East Kent: which should you plant?",
+      "structure": "comparison",
+      "videoId": "N_HNQWHFmlk",
+      "channel": "Staffordshire Wildlife Trust",
+      "datePublished": "2026-12-09"
     }
   ],
   "lastAuditAt": "2026-12-08T08:00:00Z",
   "auditStatus": "issues",
   "issueCount": 4,
-  "note": "8 Dec audit: 1 auto-fix (sitemap lastmod how-to/ hub: 12-07 -> 12-08). 3 new articles (griselinia-vs-escallonia, holly-trimming, privet-renovation) fully integrated. All SEO, schema, tone checks pass. Carry-over: 17 broken internal links (planned pages); YouTube proxy block; 2 pages missing WCA callout (feeding-hedges, hedge-aphids-treatment); TEMPLATES/how-to.md missing pests category."
+  "note": "9 Dec run: 3 new articles (dormice/decision-tree, holly-cuttings/procedural, hornbeam-vs-hawthorn/comparison). All SEO, schema, tone checks pass. Carry-over: 17 broken internal links; 2 pages missing WCA callout (feeding-hedges, hedge-aphids-treatment); TEMPLATES/how-to.md missing pests category."
 }
