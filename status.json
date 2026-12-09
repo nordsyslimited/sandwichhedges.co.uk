@@ -59,8 +59,8 @@
       "datePublished": "2026-12-09"
     }
   ],
-  "lastAuditAt": "2026-12-08T08:00:00Z",
+  "lastAuditAt": "2026-12-09T08:00:00Z",
   "auditStatus": "issues",
-  "issueCount": 4,
-  "note": "9 Dec run: 3 new articles (dormice/decision-tree, holly-cuttings/procedural, hornbeam-vs-hawthorn/comparison). All SEO, schema, tone checks pass. Carry-over: 17 broken internal links; 2 pages missing WCA callout (feeding-hedges, hedge-aphids-treatment); TEMPLATES/how-to.md missing pests category."
+  "issueCount": 1,
+  "note": "9 Dec audit: auto-fixed 'robust' filler word in holly-hedge-cuttings.html. Previous carry-over issues (broken links, WCA callouts) now resolved. 1 needs-review: 100 YouTube embeds unverifiable (proxy blocks outbound to youtube.com); manual spot-check recommended."
 }
