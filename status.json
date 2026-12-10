@@ -1,25 +1,26 @@
 {
-  "lastRunAt": "2026-12-09T03:30:00Z",
+  "lastRunAt": "2026-12-10T03:36:00Z",
   "status": "success",
   "added": 3,
   "skipped": 0,
   "failed": 0,
-  "durationSec": 510,
-  "totalOnSite": 344,
+  "durationSec": 390,
+  "totalOnSite": 347,
   "previousStructures": [
-    "procedural",
+    "comparison",
     "checklist-first",
     "procedural",
-    "decision-tree",
-    "decision-tree",
-    "procedural",
     "comparison",
+    "procedural",
     "decision-tree",
     "procedural",
     "comparison",
     "checklist-first",
     "procedural",
     "comparison",
+    "decision-tree",
+    "procedural",
+    "comparison",
     "checklist-first",
     "procedural",
     "comparison",
@@ -30,37 +31,36 @@
     "procedural",
     "checklist-first",
     "decision-tree",
-    "procedural",
-    "comparison"
+    "procedural"
   ],
   "lastArticles": [
     {
-      "slug": "hazel-dormice-hedge-management",
-      "title": "Hazel dormice and hedgerows: dormouse-friendly hedge management in East Kent",
-      "structure": "decision-tree",
-      "videoId": "xc5rVJken8A",
-      "channel": "Yorkshire Wildlife Trust",
-      "datePublished": "2026-12-09"
-    },
-    {
-      "slug": "holly-hedge-cuttings",
-      "title": "How to take holly cuttings for a hedge",
+      "slug": "privet-hedge-trimming-technique",
+      "title": "Privet hedge trimming technique: a step-by-step guide",
       "structure": "procedural",
-      "videoId": "kejTtmzPDr0",
-      "channel": "Mark's House and Garden UK",
-      "datePublished": "2026-12-09"
+      "videoId": "GiyvKs4Ehws",
+      "channel": "unconfirmed (UK privet content, referenced on Ashridge Trees blog)",
+      "datePublished": "2026-12-10"
     },
     {
-      "slug": "hornbeam-vs-hawthorn-kent",
-      "title": "Hornbeam vs hawthorn hedge in East Kent: which should you plant?",
+      "slug": "hawthorn-hedge-trimming-technique",
+      "title": "How to trim a hawthorn hedge: technique checklist",
+      "structure": "checklist-first",
+      "videoId": "HaiwL5SVc28",
+      "channel": "Royal Horticultural Society (RHS)",
+      "datePublished": "2026-12-10"
+    },
+    {
+      "slug": "laurel-hedge-trimming-technique",
+      "title": "Laurel hedge trimming: secateurs or electric trimmer?",
       "structure": "comparison",
-      "videoId": "N_HNQWHFmlk",
-      "channel": "Staffordshire Wildlife Trust",
-      "datePublished": "2026-12-09"
+      "videoId": "QUrnehX5kw0",
+      "channel": "Gardeners' World (BBC)",
+      "datePublished": "2026-12-10"
     }
   ],
   "lastAuditAt": "2026-12-09T08:00:00Z",
   "auditStatus": "issues",
   "issueCount": 1,
-  "note": "9 Dec audit: auto-fixed 'robust' filler word in holly-hedge-cuttings.html. Previous carry-over issues (broken links, WCA callouts) now resolved. 1 needs-review: 100 YouTube embeds unverifiable (proxy blocks outbound to youtube.com); manual spot-check recommended."
+  "note": "10 Dec: 3 articles added (privet technique/procedural, hawthorn technique/checklist-first, laurel technique/comparison). YouTube network-blocked; 2 of 3 channels confirmed by web search (RHS ~148K, Gardeners' World ~94K), 1 unconfirmed (GiyvKs4Ehws). JET-RELATED-GUIDES updated on 6 existing articles."
 }
