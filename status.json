@@ -59,8 +59,8 @@
       "datePublished": "2026-12-10"
     }
   ],
-  "lastAuditAt": "2026-12-09T08:00:00Z",
+  "lastAuditAt": "2026-12-10T08:00:00Z",
   "auditStatus": "issues",
-  "issueCount": 1,
-  "note": "10 Dec: 3 articles added (privet technique/procedural, hawthorn technique/checklist-first, laurel technique/comparison). YouTube network-blocked; 2 of 3 channels confirmed by web search (RHS ~148K, Gardeners' World ~94K), 1 unconfirmed (GiyvKs4Ehws). JET-RELATED-GUIDES updated on 6 existing articles."
+  "issueCount": 2,
+  "note": "10 Dec audit: 1 auto-fix (em-dash in hawthorn FAQ JSON-LD, replaced with parentheses). Needs-review: 17 broken relative links across 8 how-to pages, YouTube unverifiable (network-blocked). All SEO, BreadcrumbList, canonical, analytics, robots checks pass across 377 pages."
 }
