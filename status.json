@@ -59,8 +59,8 @@
       "datePublished": "2026-12-11"
     }
   ],
-  "lastAuditAt": "2026-12-10T08:00:00Z",
+  "lastAuditAt": "2026-12-11T08:00:00Z",
   "auditStatus": "issues",
-  "issueCount": 2,
-  "note": "11 Dec: added yew-hedge-trimming-technique (decision-tree), box-hedge-trimming-technique (procedural), leylandii-trimming-technique (checklist-first). YouTube network-blocked; video IDs from UK search results, channels unconfirmed. JET-RELATED-GUIDES updated on 5 existing articles. Total how-to pages (excl. index): 350."
+  "issueCount": 4,
+  "note": "11 Dec audit: no auto-fixes needed. 4 needs-review items: 17 broken internal links (10 files, unchanged), YouTube unverifiable (network proxy), WCA-1981 nesting callout missing on formal-vs-informal-hedge + hedge-arch-gateway-training + loppers-hedge-renovation, HowTo schema on trim-a-hedge-straight.html (should be Article). Three new articles (yew/box/leylandii trimming technique) pass all SEO checks."
 }
