@@ -1,18 +1,12 @@
 {
-  "lastRunAt": "2026-12-10T03:36:00Z",
+  "lastRunAt": "2026-12-11T04:00:00Z",
   "status": "success",
   "added": 3,
   "skipped": 0,
   "failed": 0,
-  "durationSec": 390,
-  "totalOnSite": 347,
+  "durationSec": 600,
+  "totalOnSite": 350,
   "previousStructures": [
-    "comparison",
-    "checklist-first",
-    "procedural",
-    "comparison",
-    "procedural",
-    "decision-tree",
     "procedural",
     "comparison",
     "checklist-first",
@@ -31,36 +25,42 @@
     "procedural",
     "checklist-first",
     "decision-tree",
-    "procedural"
+    "procedural",
+    "procedural",
+    "checklist-first",
+    "comparison",
+    "decision-tree",
+    "procedural",
+    "checklist-first"
   ],
   "lastArticles": [
     {
-      "slug": "privet-hedge-trimming-technique",
-      "title": "Privet hedge trimming technique: a step-by-step guide",
+      "slug": "yew-hedge-trimming-technique",
+      "title": "Yew hedge trimming technique: when and how to cut Taxus",
+      "structure": "decision-tree",
+      "videoId": "C6imCabcPF4",
+      "channel": "unconfirmed (UK yew hedge content, found via UK hedge-care search)",
+      "datePublished": "2026-12-11"
+    },
+    {
+      "slug": "box-hedge-trimming-technique",
+      "title": "Box hedge trimming technique: step by step for Buxus",
       "structure": "procedural",
-      "videoId": "GiyvKs4Ehws",
-      "channel": "unconfirmed (UK privet content, referenced on Ashridge Trees blog)",
-      "datePublished": "2026-12-10"
+      "videoId": "YZz_57aJGow",
+      "channel": "unconfirmed (UK box hedge content filmed in Kent, found via UK box hedge search)",
+      "datePublished": "2026-12-11"
     },
     {
-      "slug": "hawthorn-hedge-trimming-technique",
-      "title": "How to trim a hawthorn hedge: technique checklist",
+      "slug": "leylandii-trimming-technique",
+      "title": "Leylandii trimming technique: the practical cutting checklist",
       "structure": "checklist-first",
-      "videoId": "HaiwL5SVc28",
-      "channel": "Royal Horticultural Society (RHS)",
-      "datePublished": "2026-12-10"
-    },
-    {
-      "slug": "laurel-hedge-trimming-technique",
-      "title": "Laurel hedge trimming: secateurs or electric trimmer?",
-      "structure": "comparison",
-      "videoId": "QUrnehX5kw0",
-      "channel": "Gardeners' World (BBC)",
-      "datePublished": "2026-12-10"
+      "videoId": "ze42VFhiLCw",
+      "channel": "unconfirmed (UK conifer hedge content, described as creator's most watched video)",
+      "datePublished": "2026-12-11"
     }
   ],
   "lastAuditAt": "2026-12-10T08:00:00Z",
   "auditStatus": "issues",
   "issueCount": 2,
-  "note": "10 Dec audit: 1 auto-fix (em-dash in hawthorn FAQ JSON-LD, replaced with parentheses). Needs-review: 17 broken relative links across 8 how-to pages, YouTube unverifiable (network-blocked). All SEO, BreadcrumbList, canonical, analytics, robots checks pass across 377 pages."
+  "note": "11 Dec: added yew-hedge-trimming-technique (decision-tree), box-hedge-trimming-technique (procedural), leylandii-trimming-technique (checklist-first). YouTube network-blocked; video IDs from UK search results, channels unconfirmed. JET-RELATED-GUIDES updated on 5 existing articles. Total how-to pages (excl. index): 350."
 }
