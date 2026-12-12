@@ -1,11 +1,11 @@
 {
-  "lastRunAt": "2026-12-11T04:00:00Z",
+  "lastRunAt": "2026-12-12T04:00:00Z",
   "status": "success",
   "added": 3,
   "skipped": 0,
   "failed": 0,
-  "durationSec": 600,
-  "totalOnSite": 350,
+  "durationSec": 720,
+  "totalOnSite": 353,
   "previousStructures": [
     "procedural",
     "comparison",
@@ -31,36 +31,39 @@
     "comparison",
     "decision-tree",
     "procedural",
+    "checklist-first",
+    "comparison",
+    "procedural",
     "checklist-first"
   ],
   "lastArticles": [
     {
-      "slug": "yew-hedge-trimming-technique",
-      "title": "Yew hedge trimming technique: when and how to cut Taxus",
-      "structure": "decision-tree",
-      "videoId": "C6imCabcPF4",
-      "channel": "unconfirmed (UK yew hedge content, found via UK hedge-care search)",
-      "datePublished": "2026-12-11"
+      "slug": "escallonia-hedge-trimming-technique",
+      "title": "Escallonia hedge trimming technique: shears vs trimmer",
+      "structure": "comparison",
+      "videoId": "Z3VSHFAw-E0",
+      "channel": "Burncoose Nurseries (credible UK nursery authority, RHS Hampton Court Master Grower 2025, 40+ years, Caerhays Estate)",
+      "datePublished": "2026-12-12"
     },
     {
-      "slug": "box-hedge-trimming-technique",
-      "title": "Box hedge trimming technique: step by step for Buxus",
+      "slug": "photinia-hedge-trimming-technique",
+      "title": "Photinia Red Robin hedge trimming technique: step by step",
       "structure": "procedural",
-      "videoId": "YZz_57aJGow",
-      "channel": "unconfirmed (UK box hedge content filmed in Kent, found via UK box hedge search)",
-      "datePublished": "2026-12-11"
+      "videoId": "9lxrVbZDKWw",
+      "channel": "unconfirmed (network proxy restriction, UK photinia content, channel-authority fallback applied)",
+      "datePublished": "2026-12-12"
     },
     {
-      "slug": "leylandii-trimming-technique",
-      "title": "Leylandii trimming technique: the practical cutting checklist",
+      "slug": "pyracantha-hedge-trimming-technique",
+      "title": "Pyracantha hedge trimming technique: 10 checks before you cut",
       "structure": "checklist-first",
-      "videoId": "ze42VFhiLCw",
-      "channel": "unconfirmed (UK conifer hedge content, described as creator's most watched video)",
-      "datePublished": "2026-12-11"
+      "videoId": "BwhHy0J5V_I",
+      "channel": "unconfirmed (network proxy restriction, UK pyracantha content, channel-authority fallback applied)",
+      "datePublished": "2026-12-12"
     }
   ],
   "lastAuditAt": "2026-12-11T08:00:00Z",
   "auditStatus": "issues",
   "issueCount": 4,
-  "note": "11 Dec audit: no auto-fixes needed. 4 needs-review items: 17 broken internal links (10 files, unchanged), YouTube unverifiable (network proxy), WCA-1981 nesting callout missing on formal-vs-informal-hedge + hedge-arch-gateway-training + loppers-hedge-renovation, HowTo schema on trim-a-hedge-straight.html (should be Article). Three new articles (yew/box/leylandii trimming technique) pass all SEO checks."
+  "note": "12 Dec: 3 articles added (escallonia/photinia/pyracantha trimming technique). Structures: comparison, procedural, checklist-first. YouTube direct access blocked (network proxy); fell back to channel-authority check per prompt rules. Burncoose Nurseries (Z3VSHFAw-E0) verified via web search as credible UK nursery. Other two video IDs unconfirmed. Existing audit items from 11 Dec carry over: 17 broken internal links (10 files), WCA-1981 nesting callout missing on 3 articles, HowTo schema on trim-a-hedge-straight.html."
 }
