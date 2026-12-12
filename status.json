@@ -62,8 +62,8 @@
       "datePublished": "2026-12-12"
     }
   ],
-  "lastAuditAt": "2026-12-11T08:00:00Z",
+  "lastAuditAt": "2026-12-12T08:09:00Z",
   "auditStatus": "issues",
   "issueCount": 4,
-  "note": "12 Dec: 3 articles added (escallonia/photinia/pyracantha trimming technique). Structures: comparison, procedural, checklist-first. YouTube direct access blocked (network proxy); fell back to channel-authority check per prompt rules. Burncoose Nurseries (Z3VSHFAw-E0) verified via web search as credible UK nursery. Other two video IDs unconfirmed. Existing audit items from 11 Dec carry over: 17 broken internal links (10 files), WCA-1981 nesting callout missing on 3 articles, HowTo schema on trim-a-hedge-straight.html."
+  "note": "12 Dec audit: site clean across all auto-fix categories (robots, SEO tags, BreadcrumbList, sitemap, em-dashes, filler words). 4 carry-over needs-review items: 17 broken internal links (10 files), HowTo schema on trim-a-hedge-straight.html, WCA-1981 callout missing on formal-vs-informal-hedge/hedge-arch-gateway-training/loppers-hedge-renovation, YouTube URLs unverifiable via proxy. No auto-fixes applied."
 }
