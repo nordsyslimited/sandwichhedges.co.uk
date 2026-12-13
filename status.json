@@ -1,11 +1,11 @@
 {
-  "lastRunAt": "2026-12-12T04:00:00Z",
+  "lastRunAt": "2026-12-13T04:00:00Z",
   "status": "success",
   "added": 3,
   "skipped": 0,
   "failed": 0,
-  "durationSec": 720,
-  "totalOnSite": 353,
+  "durationSec": 740,
+  "totalOnSite": 356,
   "previousStructures": [
     "procedural",
     "comparison",
@@ -34,36 +34,39 @@
     "checklist-first",
     "comparison",
     "procedural",
-    "checklist-first"
+    "checklist-first",
+    "decision-tree",
+    "procedural",
+    "comparison"
   ],
   "lastArticles": [
     {
-      "slug": "escallonia-hedge-trimming-technique",
-      "title": "Escallonia hedge trimming technique: shears vs trimmer",
-      "structure": "comparison",
-      "videoId": "Z3VSHFAw-E0",
-      "channel": "Burncoose Nurseries (credible UK nursery authority, RHS Hampton Court Master Grower 2025, 40+ years, Caerhays Estate)",
-      "datePublished": "2026-12-12"
+      "slug": "forsythia-hedge-trimming-technique",
+      "title": "Forsythia hedge trimming technique: the decisions that matter",
+      "structure": "decision-tree",
+      "videoId": "8YCejjV8UjU",
+      "channel": "Burncoose Nurseries (credible UK nursery authority, RHS Hampton Court Master Grower 2025, 40+ years, Caerhays Estate; same channel as 12 Dec escallonia article)",
+      "datePublished": "2026-12-13"
     },
     {
-      "slug": "photinia-hedge-trimming-technique",
-      "title": "Photinia Red Robin hedge trimming technique: step by step",
+      "slug": "lavender-hedge-trimming-technique",
+      "title": "Lavender hedge trimming technique: step by step",
       "structure": "procedural",
-      "videoId": "9lxrVbZDKWw",
-      "channel": "unconfirmed (network proxy restriction, UK photinia content, channel-authority fallback applied)",
-      "datePublished": "2026-12-12"
+      "videoId": "jANzOympIxw",
+      "channel": "Cramden Nursery (UK garden centre est. 1982, lavender specialist; channel-authority fallback applied)",
+      "datePublished": "2026-12-13"
     },
     {
-      "slug": "pyracantha-hedge-trimming-technique",
-      "title": "Pyracantha hedge trimming technique: 10 checks before you cut",
-      "structure": "checklist-first",
-      "videoId": "BwhHy0J5V_I",
-      "channel": "unconfirmed (network proxy restriction, UK pyracantha content, channel-authority fallback applied)",
-      "datePublished": "2026-12-12"
+      "slug": "beech-hedge-annual-maintenance",
+      "title": "Beech hedge annual maintenance: one cut or two?",
+      "structure": "comparison",
+      "videoId": "UWJ_A61eCHY",
+      "channel": "unconfirmed (UK beech hedge content, title states 'British Cottage Garden'; channel-authority fallback applied)",
+      "datePublished": "2026-12-13"
     }
   ],
   "lastAuditAt": "2026-12-12T08:09:00Z",
   "auditStatus": "issues",
   "issueCount": 4,
-  "note": "12 Dec audit: site clean across all auto-fix categories (robots, SEO tags, BreadcrumbList, sitemap, em-dashes, filler words). 4 carry-over needs-review items: 17 broken internal links (10 files), HowTo schema on trim-a-hedge-straight.html, WCA-1981 callout missing on formal-vs-informal-hedge/hedge-arch-gateway-training/loppers-hedge-renovation, YouTube URLs unverifiable via proxy. No auto-fixes applied."
+  "note": "13 Dec: added forsythia trimming technique (decision-tree), lavender trimming technique (procedural), beech annual maintenance (comparison). JET-RELATED-GUIDES updated on 6 existing articles. YouTube network access unavailable; channel-authority fallback applied for all 3 videos. Carry-over audit items from 12 Dec: 17 broken internal links, HowTo schema on trim-a-hedge-straight.html, 3 articles missing WCA-1981 callout."
 }
