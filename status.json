@@ -65,8 +65,8 @@
       "datePublished": "2026-12-13"
     }
   ],
-  "lastAuditAt": "2026-12-12T08:09:00Z",
+  "lastAuditAt": "2026-12-13T08:09:00Z",
   "auditStatus": "issues",
   "issueCount": 4,
-  "note": "13 Dec: added forsythia trimming technique (decision-tree), lavender trimming technique (procedural), beech annual maintenance (comparison). JET-RELATED-GUIDES updated on 6 existing articles. YouTube network access unavailable; channel-authority fallback applied for all 3 videos. Carry-over audit items from 12 Dec: 17 broken internal links, HowTo schema on trim-a-hedge-straight.html, 3 articles missing WCA-1981 callout."
+  "note": "13 Dec audit: 386 pages, all pass SEO/theme-color/canonical/analytics/BreadcrumbList/robots/sitemap checks. 3 new articles (forsythia, lavender, beech-annual-maintenance) clean. No em-dashes, no banned filler. Carry-over: 17 broken internal links, HowTo schema on trim-a-hedge-straight.html, 3 articles missing WCA-1981 callout, YouTube unverifiable via proxy."
 }
