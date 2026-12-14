@@ -14,8 +14,8 @@
     {"slug":"santolina-hedge-care","title":"Santolina hedge care: the two-cut year","structure":"procedural","videoId":null,"channel":null,"datePublished":"2026-12-14"},
     {"slug":"kerria-japonica-hedge-care","title":"Kerria japonica as a garden hedge: formal or informal?","structure":"comparison","videoId":null,"channel":null,"datePublished":"2026-12-14"}
   ],
-  "lastAuditAt": "2026-12-13T08:09:00Z",
+  "lastAuditAt": "2026-12-14T08:09:00Z",
   "auditStatus": "issues",
   "issueCount": 4,
-  "note": "14 Dec: 3 new articles (physocarpus, santolina, kerria-japonica). 1 video verified (Jason Gardener, 15.8K subs, Norfolk UK); 2 articles have no video reference (channel-authority verification not possible in this session). YouTube unverifiable via proxy. Carry-over: 17 broken internal links, HowTo schema on trim-a-hedge-straight.html, 3 articles missing WCA-1981 callout."
+  "note": "14 Dec audit: no auto-fixes. All 359 how-to articles in sitemap and index. All pages pass SEO checks (title, description, canonical, theme-color, BreadcrumbList). No em-dashes, banned filler, NordSys mentions, or tracking scripts. 4 carry-over needs-review: 17 broken internal links, HowTo schema on trim-a-hedge-straight.html, YouTube unverifiable via proxy, 3 articles with possible missing WCA-1981 nesting callout (feeding-hedges, loppers-hedge-renovation, vine-weevil-hedge-damage)."
 }
