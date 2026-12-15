@@ -1,21 +1,21 @@
 {
-  "lastRunAt": "2026-12-14T04:00:00Z",
+  "lastRunAt": "2026-12-15T04:00:00Z",
   "status": "success",
   "added": 3,
   "skipped": 0,
   "failed": 0,
-  "durationSec": 820,
-  "totalOnSite": 359,
+  "durationSec": 890,
+  "totalOnSite": 362,
   "previousStructures": [
-    "procedural","comparison","checklist-first","procedural","comparison","decision-tree","procedural","comparison","checklist-first","procedural","comparison","procedural","checklist-first","decision-tree","comparison","procedural","checklist-first","decision-tree","procedural","procedural","checklist-first","comparison","decision-tree","procedural","checklist-first","comparison","procedural","checklist-first","decision-tree","procedural","comparison","decision-tree","procedural","comparison","checklist-first","procedural","comparison"
+    "procedural","comparison","checklist-first","procedural","comparison","decision-tree","procedural","comparison","checklist-first","procedural","comparison","procedural","checklist-first","decision-tree","comparison","procedural","checklist-first","decision-tree","procedural","procedural","checklist-first","comparison","decision-tree","procedural","checklist-first","comparison","procedural","checklist-first","decision-tree","procedural","comparison","decision-tree","procedural","comparison","checklist-first","procedural","comparison","checklist-first","procedural","comparison"
   ],
   "lastArticles": [
-    {"slug":"physocarpus-hedge-care","title":"Physocarpus hedge care: key facts at a glance","structure":"checklist-first","videoId":"AaqWvtoK0y8","channel":"Jason Gardener (@jasongardener3425, Norfolk UK professional, ~15,800 subscribers; channel-authority confirmed via Feedspot listing)","datePublished":"2026-12-14"},
-    {"slug":"santolina-hedge-care","title":"Santolina hedge care: the two-cut year","structure":"procedural","videoId":null,"channel":null,"datePublished":"2026-12-14"},
-    {"slug":"kerria-japonica-hedge-care","title":"Kerria japonica as a garden hedge: formal or informal?","structure":"comparison","videoId":null,"channel":null,"datePublished":"2026-12-14"}
+    {"slug":"potentilla-fruticosa-hedge-care","title":"Potentilla fruticosa as a hedge in East Kent","structure":"comparison","videoId":null,"channel":null,"datePublished":"2026-12-15"},
+    {"slug":"choisya-hedge-renovation","title":"How to renovate an overgrown choisya hedge","structure":"procedural","videoId":null,"channel":null,"datePublished":"2026-12-15"},
+    {"slug":"deutzia-hedge-renovation","title":"Renovating an overgrown deutzia hedge","structure":"decision-tree","videoId":null,"channel":null,"datePublished":"2026-12-15"}
   ],
   "lastAuditAt": "2026-12-14T08:09:00Z",
   "auditStatus": "issues",
   "issueCount": 4,
-  "note": "14 Dec audit: no auto-fixes. All 359 how-to articles in sitemap and index. All pages pass SEO checks (title, description, canonical, theme-color, BreadcrumbList). No em-dashes, banned filler, NordSys mentions, or tracking scripts. 4 carry-over needs-review: 17 broken internal links, HowTo schema on trim-a-hedge-straight.html, YouTube unverifiable via proxy, 3 articles with possible missing WCA-1981 nesting callout (feeding-hedges, loppers-hedge-renovation, vine-weevil-hedge-damage)."
+  "note": "15 Dec: 3 articles added (potentilla-fruticosa-hedge-care, choisya-hedge-renovation, deutzia-hedge-renovation). No videos: YouTube and stat-site network blocked in session for third successive run. Structures: comparison, procedural, decision-tree. 4 carry-over audit issues from 14 Dec: 17 broken internal links, HowTo schema on trim-a-hedge-straight.html, 3 articles possibly missing WCA-1981 nesting callout."
 }
