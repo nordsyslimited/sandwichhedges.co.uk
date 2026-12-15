@@ -14,8 +14,8 @@
     {"slug":"choisya-hedge-renovation","title":"How to renovate an overgrown choisya hedge","structure":"procedural","videoId":null,"channel":null,"datePublished":"2026-12-15"},
     {"slug":"deutzia-hedge-renovation","title":"Renovating an overgrown deutzia hedge","structure":"decision-tree","videoId":null,"channel":null,"datePublished":"2026-12-15"}
   ],
-  "lastAuditAt": "2026-12-14T08:09:00Z",
+  "lastAuditAt": "2026-12-15T08:09:00Z",
   "auditStatus": "issues",
-  "issueCount": 4,
-  "note": "15 Dec: 3 articles added (potentilla-fruticosa-hedge-care, choisya-hedge-renovation, deutzia-hedge-renovation). No videos: YouTube and stat-site network blocked in session for third successive run. Structures: comparison, procedural, decision-tree. 4 carry-over audit issues from 14 Dec: 17 broken internal links, HowTo schema on trim-a-hedge-straight.html, 3 articles possibly missing WCA-1981 nesting callout."
+  "issueCount": 3,
+  "note": "15 Dec audit: 1 auto-fix (sitemap how-to/ lastmod updated to 2026-12-15). 3 needs-review: 25 broken internal links (up from 17, including 1 new from choisya-hedge-renovation), YouTube embed verification blocked for 4th consecutive run (youtube.com:443 refused at proxy), beech-hedge-winter-leaves.html trimming-timing section lacks WCA-1981 callout. trim-a-hedge-straight.html HowTo schema confirmed valid per AGENTS.md. All SEO, analytics, geo, JSON-LD, robots, filler-word checks pass."
 }
