@@ -1,21 +1,21 @@
 {
-  "lastRunAt": "2026-12-15T04:00:00Z",
+  "lastRunAt": "2026-12-16T03:09:00Z",
   "status": "success",
   "added": 3,
   "skipped": 0,
   "failed": 0,
-  "durationSec": 890,
-  "totalOnSite": 362,
+  "durationSec": 920,
+  "totalOnSite": 365,
   "previousStructures": [
-    "procedural","comparison","checklist-first","procedural","comparison","decision-tree","procedural","comparison","checklist-first","procedural","comparison","procedural","checklist-first","decision-tree","comparison","procedural","checklist-first","decision-tree","procedural","procedural","checklist-first","comparison","decision-tree","procedural","checklist-first","comparison","procedural","checklist-first","decision-tree","procedural","comparison","decision-tree","procedural","comparison","checklist-first","procedural","comparison","checklist-first","procedural","comparison"
+    "procedural","comparison","checklist-first","procedural","comparison","decision-tree","procedural","comparison","checklist-first","procedural","comparison","procedural","checklist-first","decision-tree","comparison","procedural","checklist-first","decision-tree","procedural","procedural","checklist-first","comparison","decision-tree","procedural","checklist-first","comparison","procedural","checklist-first","decision-tree","procedural","comparison","decision-tree","procedural","comparison","checklist-first","procedural","comparison","checklist-first","procedural","comparison","procedural","comparison","checklist-first"
   ],
   "lastArticles": [
-    {"slug":"potentilla-fruticosa-hedge-care","title":"Potentilla fruticosa as a hedge in East Kent","structure":"comparison","videoId":null,"channel":null,"datePublished":"2026-12-15"},
-    {"slug":"choisya-hedge-renovation","title":"How to renovate an overgrown choisya hedge","structure":"procedural","videoId":null,"channel":null,"datePublished":"2026-12-15"},
-    {"slug":"deutzia-hedge-renovation","title":"Renovating an overgrown deutzia hedge","structure":"decision-tree","videoId":null,"channel":null,"datePublished":"2026-12-15"}
+    {"slug":"pittosporum-hedge-trimming-technique","title":"Pittosporum hedge trimming: checklist before you cut","structure":"checklist-first","videoId":null,"channel":null,"datePublished":"2026-12-16"},
+    {"slug":"viburnum-tinus-hedge-trimming-technique","title":"Viburnum tinus hedge trimming technique: timing and tool comparison","structure":"comparison","videoId":null,"channel":null,"datePublished":"2026-12-16"},
+    {"slug":"griselinia-hedge-trimming-technique","title":"Griselinia hedge trimming technique: step by step","structure":"procedural","videoId":null,"channel":null,"datePublished":"2026-12-16"}
   ],
   "lastAuditAt": "2026-12-15T08:09:00Z",
   "auditStatus": "issues",
   "issueCount": 3,
-  "note": "15 Dec audit: 1 auto-fix (sitemap how-to/ lastmod updated to 2026-12-15). 3 needs-review: 25 broken internal links (up from 17, including 1 new from choisya-hedge-renovation), YouTube embed verification blocked for 4th consecutive run (youtube.com:443 refused at proxy), beech-hedge-winter-leaves.html trimming-timing section lacks WCA-1981 callout. trim-a-hedge-straight.html HowTo schema confirmed valid per AGENTS.md. All SEO, analytics, geo, JSON-LD, robots, filler-word checks pass."
+  "note": "16 Dec content: 3 articles added (griselinia-hedge-trimming-technique, viburnum-tinus-hedge-trimming-technique, pittosporum-hedge-trimming-technique). YouTube embed verification blocked for 5th consecutive run (youtube.com:443 refused at proxy). No video embeds this run. 4 existing article JET blocks updated. Audit issues from 2026-12-15 (broken links, beech WCA callout) carried forward unresolved."
 }
