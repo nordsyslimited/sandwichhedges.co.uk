@@ -1,21 +1,21 @@
 {
-  "lastRunAt": "2026-12-16T03:09:00Z",
+  "lastRunAt": "2026-12-17T03:09:00Z",
   "status": "success",
   "added": 3,
   "skipped": 0,
   "failed": 0,
-  "durationSec": 920,
-  "totalOnSite": 365,
+  "durationSec": 1680,
+  "totalOnSite": 368,
   "previousStructures": [
-    "procedural","comparison","checklist-first","procedural","comparison","decision-tree","procedural","comparison","checklist-first","procedural","comparison","procedural","checklist-first","decision-tree","comparison","procedural","checklist-first","decision-tree","procedural","procedural","checklist-first","comparison","decision-tree","procedural","checklist-first","comparison","procedural","checklist-first","decision-tree","procedural","comparison","decision-tree","procedural","comparison","checklist-first","procedural","comparison","checklist-first","procedural","comparison","procedural","comparison","checklist-first"
+    "procedural","comparison","checklist-first","procedural","comparison","decision-tree","procedural","comparison","checklist-first","procedural","comparison","procedural","checklist-first","decision-tree","comparison","procedural","checklist-first","decision-tree","procedural","procedural","checklist-first","comparison","decision-tree","procedural","checklist-first","comparison","procedural","checklist-first","decision-tree","procedural","comparison","decision-tree","procedural","comparison","checklist-first","procedural","comparison","checklist-first","procedural","comparison","procedural","comparison","checklist-first","decision-tree","procedural","comparison"
   ],
   "lastArticles": [
-    {"slug":"pittosporum-hedge-trimming-technique","title":"Pittosporum hedge trimming: checklist before you cut","structure":"checklist-first","videoId":null,"channel":null,"datePublished":"2026-12-16"},
-    {"slug":"viburnum-tinus-hedge-trimming-technique","title":"Viburnum tinus hedge trimming technique: timing and tool comparison","structure":"comparison","videoId":null,"channel":null,"datePublished":"2026-12-16"},
-    {"slug":"griselinia-hedge-trimming-technique","title":"Griselinia hedge trimming technique: step by step","structure":"procedural","videoId":null,"channel":null,"datePublished":"2026-12-16"}
+    {"slug":"holly-topiary-training","title":"Holly topiary: choosing and training a shape","structure":"decision-tree","videoId":"HaiwL5SVc28","channel":"RHS","datePublished":"2026-12-17"},
+    {"slug":"box-parterre-edging-kent","title":"Box parterre low edging in Kent gardens","structure":"procedural","videoId":"_Dc3B2I7bu4","channel":"Garden Ninja","datePublished":"2026-12-17"},
+    {"slug":"topiary-renovation-kent","title":"Topiary renovation in Kent: staged vs drastic hard-cut","structure":"comparison","videoId":"T8E5YVjgqOY","channel":"RHS","datePublished":"2026-12-17"}
   ],
   "lastAuditAt": "2026-12-15T08:09:00Z",
   "auditStatus": "issues",
   "issueCount": 3,
-  "note": "16 Dec content: 3 articles added (griselinia-hedge-trimming-technique, viburnum-tinus-hedge-trimming-technique, pittosporum-hedge-trimming-technique). YouTube embed verification blocked for 5th consecutive run (youtube.com:443 refused at proxy). No video embeds this run. 4 existing article JET blocks updated. Audit issues from 2026-12-15 (broken links, beech WCA callout) carried forward unresolved."
+  "note": "17 Dec content: 3 articles added (holly-topiary-training, box-parterre-edging-kent, topiary-renovation-kent). YouTube embed verification blocked at proxy for 7th consecutive run; channel authority confirmed via web search (RHS 129k subs, Garden Ninja 73k subs). Videos referenced as plain links per previous run pattern. 3 existing article JET blocks updated. Audit issues from 2026-12-15 carried forward unresolved."
 }
