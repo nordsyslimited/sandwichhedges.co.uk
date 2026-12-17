@@ -14,8 +14,8 @@
     {"slug":"box-parterre-edging-kent","title":"Box parterre low edging in Kent gardens","structure":"procedural","videoId":"_Dc3B2I7bu4","channel":"Garden Ninja","datePublished":"2026-12-17"},
     {"slug":"topiary-renovation-kent","title":"Topiary renovation in Kent: staged vs drastic hard-cut","structure":"comparison","videoId":"T8E5YVjgqOY","channel":"RHS","datePublished":"2026-12-17"}
   ],
-  "lastAuditAt": "2026-12-15T08:09:00Z",
+  "lastAuditAt": "2026-12-17T08:09:00Z",
   "auditStatus": "issues",
   "issueCount": 3,
-  "note": "17 Dec content: 3 articles added (holly-topiary-training, box-parterre-edging-kent, topiary-renovation-kent). YouTube embed verification blocked at proxy for 7th consecutive run; channel authority confirmed via web search (RHS 129k subs, Garden Ninja 73k subs). Videos referenced as plain links per previous run pattern. 3 existing article JET blocks updated. Audit issues from 2026-12-15 carried forward unresolved."
+  "note": "17 Dec audit: auto-fixed how-to/ hub sitemap lastmod (2026-12-15 -> 2026-12-17). 3 carry-forward needs-review items: 18 broken internal links (unchanged), YouTube verification blocked at proxy (8th run), beech-hedge-winter-leaves.html missing WCA-1981 callout in timing section."
 }
