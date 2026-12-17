@@ -100,64 +100,7 @@
         <p>Sandwich, Kent. Covering <a href="areas/sandwich.html">Sandwich</a>, <a href="areas/deal.html">Deal</a>, <a href="areas/worth.html">Worth</a>, <a href="areas/ash.html">Ash</a>, <a href="areas/woodnesborough.html">Woodnesborough</a>, <a href="areas/eastry.html">Eastry</a>, <a href="areas/sandwich-bay.html">Sandwich Bay</a> and the villages in between.</p>
       </div>
       <div>
-        <form class="form" action="/contact-submit.php" method="POST">
-          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
-          <h3 style="margin-top:0;">Send a message</h3>
-          <p style="font-size:0.85rem; color: var(--ink-500); margin-top:-0.4rem; margin-bottom:1.2rem;">All fields required. <span aria-hidden="true">*</span></p>
-          <p class="form-alert form-alert--error" data-status="invalid" role="alert" hidden>Please fill in every field before sending.</p>
-          <p class="form-alert form-alert--error" data-status="error" role="alert" hidden>Something went wrong sending your message. Please try again, or WhatsApp Richard on 07763 100477.</p>
-          <div class="form-row">
-            <div class="form-field">
-              <label for="name">Your name <span aria-hidden="true" style="color:var(--clay-600);">*</span></label>
-              <input id="name" name="name" type="text" required autocomplete="name" />
-            </div>
-            <div class="form-field">
-              <label for="phone">Phone <span aria-hidden="true" style="color:var(--clay-600);">*</span></label>
-              <input id="phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" pattern="[0-9\s\+\-\(\)]{7,}" title="A UK phone number so we can reply by WhatsApp or call." />
-            </div>
-          </div>
-          <div class="form-field">
-            <label for="email">Email <span aria-hidden="true" style="color:var(--clay-600);">*</span></label>
-            <input id="email" name="email" type="email" required autocomplete="email" />
-          </div>
-          <div class="form-field">
-            <label for="address">Address <span aria-hidden="true" style="color:var(--clay-600);">*</span></label>
-            <input id="address" name="address" type="text" required autocomplete="street-address" placeholder="House name or number and street" />
-          </div>
-          <div class="form-row">
-            <div class="form-field">
-              <label for="postcode">Postcode <span aria-hidden="true" style="color:var(--clay-600);">*</span></label>
-              <input id="postcode" name="postcode" type="text" required autocomplete="postal-code" inputmode="text" pattern="^([A-Za-z]{1,2}[0-9][A-Za-z0-9]? ?[0-9][A-Za-z]{2})$" title="A UK postcode, for example CT13 9AA." placeholder="CT13 9AA" maxlength="8" style="text-transform:uppercase;" />
-            </div>
-            <div class="form-field">
-              <label for="location">Location <span aria-hidden="true" style="color:var(--clay-600);">*</span></label>
-              <select id="location" name="location" required>
-                <option value="">Pick a village or town</option>
-                <option>Sandwich</option>
-                <option>Deal</option>
-                <option>Worth</option>
-                <option>Ash</option>
-                <option>Woodnesborough</option>
-                <option>Eastry</option>
-                <option>Sandwich Bay</option>
-                <option>Somewhere else in East Kent</option>
-              </select>
-            </div>
-          </div>
-          <fieldset class="form-field" style="border:0; padding:0; margin:0;">
-            <legend style="font-size:0.95rem; font-weight:500; margin-bottom:0.5rem;">Do you have WhatsApp? <span aria-hidden="true" style="color:var(--clay-600);">*</span></legend>
-            <div class="form-radio-group">
-              <label class="form-radio"><input type="radio" name="has_whatsapp" value="Yes" required /> <span>Yes</span></label>
-              <label class="form-radio"><input type="radio" name="has_whatsapp" value="No" /> <span>No</span></label>
-            </div>
-          </fieldset>
-          <div class="form-field">
-            <label for="message">Tell us about the hedge <span aria-hidden="true" style="color:var(--clay-600);">*</span></label>
-            <textarea id="message" name="message" placeholder="Roughly how long, how tall, what species (if you know), and what you'd like done." required minlength="10"></textarea>
-          </div>
-          <button class="btn btn-primary btn-arrow" type="submit">Send message</button>
-          <p style="font-size:0.82rem; color: var(--ink-500); margin-top:1rem; margin-bottom:0;">We'll only use your details to reply about your hedge. See our <a href="privacy.html">privacy notice</a>.</p>
-        </form>
+        <div class="wa-contact"><p>Send us a WhatsApp message with your name, postcode and what you need. Photos help.</p><p><a class="btn btn-whatsapp" href="https://wa.me/447763100477?text=From%20sandwichhedges.co.uk%3A%0A%0A" target="_blank" rel="noopener">Message us on WhatsApp: 07763 100477</a></p></div>
       </div>
     </div>
   </div>
