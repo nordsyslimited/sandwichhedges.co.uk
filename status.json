@@ -80,8 +80,8 @@
       "datePublished": "2026-12-17"
     }
   ],
-  "lastAuditAt": "2026-12-17T08:09:00Z",
+  "lastAuditAt": "2026-12-18T08:20:00Z",
   "auditStatus": "issues",
   "issueCount": 3,
-  "note": "18 Dec: no articles added. youtube.com unreachable (host does not resolve), no verifiable video IDs found via search; no fabrication."
+  "note": "18 Dec audit: 3 needs-review (20 broken internal link pairs incl 2 new ../services/ links, YouTube checks blocked by proxy for 9th run, WCA-1981 wording gaps on 5 timing articles). Auto-fixed 3: feedback.html BreadcrumbList and sitemap lastmod, kingsdown job canonical."
 }
