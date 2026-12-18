@@ -1,0 +1,27 @@
+.fb-wrap{max-width:640px;margin:0 auto;padding:2.5rem 1.25rem}
+.fb-wrap h1,.fb-wrap h2,.fb-wrap p,.fb-wrap label,.fb-wrap legend{color:inherit}
+.fb-stars{border:0;padding:0;margin:0 0 1rem;display:flex;flex-direction:row-reverse;justify-content:flex-end;flex-wrap:wrap}
+.fb-stars legend{font-weight:700;margin-bottom:.25rem;float:left;width:100%}
+.fb-stars input{position:absolute;opacity:0;width:1px;height:1px}
+.fb-stars label{font-size:2.6rem;line-height:1.1;color:#b9bdc2!important;cursor:pointer;padding:0 .12rem;display:inline-block;margin:0}
+.fb-stars input:checked~label,.fb-stars label:hover,.fb-stars label:hover~label{color:#d99a1b!important}
+.fb-stars input:focus-visible+label{outline:2px solid currentColor;border-radius:4px}
+.fb-form label.fb-l{display:block;font-weight:600;margin:.9rem 0 .25rem}
+.fb-form input[type=text],.fb-form input[type=email],.fb-form textarea{display:block;width:100%;box-sizing:border-box;font:inherit;color:#161616;background:#fff;padding:.6rem .7rem;border:1px solid #9aa0a6;border-radius:8px}
+.fb-form label.fb-check{display:flex;gap:.6rem;align-items:flex-start;margin:.8rem 0;font-weight:400}
+.fb-check input{margin-top:.35rem;flex:none;width:auto}
+.fb-wrap a{color:inherit;text-decoration:underline}
+.fb-hp{position:absolute;left:-9999px}
+.fb-btn,.fb-wrap a.fb-btn{display:inline-block;font:inherit;font-weight:700;border:2px solid currentColor;border-radius:8px;background:transparent;color:inherit;padding:.7rem 1.4rem;cursor:pointer;text-decoration:none;margin-top:.5rem}
+.fb-btn:hover{background:rgba(127,127,127,.18)}
+.fb-btn:disabled{opacity:.6}
+.fb-msg{font-weight:600;margin-top:.8rem}
+.fb-item{border:1px solid rgba(127,127,127,.4);border-radius:12px;padding:1rem 1.1rem;margin-bottom:.8rem}
+.fb-item p{margin:.35rem 0 0}
+.fb-score{color:#c88a12;letter-spacing:.05em}
+.fb-reply{border-left:3px solid currentColor;padding-left:.8rem}
+.fb-cta{text-align:center;padding:2rem 1.25rem;border-top:1px solid rgba(127,127,127,.3)}
+.fb-cta h2{margin:0 0 .25rem;color:inherit}
+.fb-cta p{margin:0;color:inherit}
+.fb-cta .fb-score{font-size:2rem;color:#d99a1b}
+.fb-cta a.fb-btn{color:inherit;text-decoration:none}
