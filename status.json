@@ -1,10 +1,10 @@
 {
-  "lastRunAt": "2026-12-18T03:15:00Z",
+  "lastRunAt": "2026-12-19T03:15:00Z",
   "status": "failure",
   "added": 0,
-  "skipped": 3,
-  "failed": 0,
-  "durationSec": 300,
+  "skipped": 0,
+  "failed": 3,
+  "durationSec": 120,
   "totalOnSite": 368,
   "previousStructures": [
     "procedural",
@@ -83,5 +83,5 @@
   "lastAuditAt": "2026-12-18T08:20:00Z",
   "auditStatus": "issues",
   "issueCount": 3,
-  "note": "18 Dec audit: 3 needs-review (20 broken internal link pairs incl 2 new ../services/ links, YouTube checks blocked by proxy for 9th run, WCA-1981 wording gaps on 5 timing articles). Auto-fixed 3: feedback.html BreadcrumbList and sitemap lastmod, kingsdown job canonical."
+  "note": "YouTube (www.youtube.com) unreachable from session network; no verifiable videos, nothing added."
 }
