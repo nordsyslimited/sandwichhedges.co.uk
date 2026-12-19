@@ -80,8 +80,8 @@
       "datePublished": "2026-12-17"
     }
   ],
-  "lastAuditAt": "2026-12-18T08:20:00Z",
+  "lastAuditAt": "2026-12-19T08:20:00Z",
   "auditStatus": "issues",
   "issueCount": 3,
-  "note": "YouTube (www.youtube.com) unreachable from session network; no verifiable videos, nothing added."
+  "note": "No auto-fixes needed. 3 review items unchanged: 20 broken internal link pairs, YouTube embeds unverifiable (proxy blocks www.youtube.com), timing articles lacking WCA 1981 wording."
 }
