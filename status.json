@@ -80,8 +80,8 @@
       "datePublished": "2026-12-17"
     }
   ],
-  "lastAuditAt": "2026-12-19T08:20:00Z",
+  "lastAuditAt": "2026-12-20T08:10:09Z",
   "auditStatus": "issues",
   "issueCount": 3,
-  "note": "No articles added: www.youtube.com is not in the allowed network domains, so no video could be verified. Nothing invented."
+  "note": "No auto-fixes needed. 3 needs-review items unchanged: 20 broken internal link pairs, YouTube embeds unverifiable (proxy blocks www.youtube.com), 6 timing articles lacking Wildlife and Countryside Act 1981 wording."
 }
