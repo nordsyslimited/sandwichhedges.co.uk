@@ -1,10 +1,10 @@
 {
-  "lastRunAt": "2026-12-19T03:15:00Z",
+  "lastRunAt": "2026-12-20T03:12:00Z",
   "status": "failure",
   "added": 0,
   "skipped": 0,
   "failed": 3,
-  "durationSec": 120,
+  "durationSec": 90,
   "totalOnSite": 368,
   "previousStructures": [
     "procedural",
@@ -83,5 +83,5 @@
   "lastAuditAt": "2026-12-19T08:20:00Z",
   "auditStatus": "issues",
   "issueCount": 3,
-  "note": "No auto-fixes needed. 3 review items unchanged: 20 broken internal link pairs, YouTube embeds unverifiable (proxy blocks www.youtube.com), timing articles lacking WCA 1981 wording."
+  "note": "No articles added: www.youtube.com is not in the allowed network domains, so no video could be verified. Nothing invented."
 }
