@@ -80,8 +80,8 @@
       "datePublished": "2026-12-17"
     }
   ],
-  "lastAuditAt": "2026-12-20T08:10:09Z",
+  "lastAuditAt": "2026-12-21T08:12:00Z",
   "auditStatus": "issues",
   "issueCount": 3,
-  "note": "www.youtube.com is not allowed by the session network settings (WebFetch and curl refused), so no video or like count could be verified. No articles written."
+  "note": "Nothing new since 20 December. Needs review: 20 broken internal link pairs, YouTube unverifiable (proxy blocks www.youtube.com), 5 timing articles lacking WCA 1981 wording. Nothing auto-fixed."
 }
