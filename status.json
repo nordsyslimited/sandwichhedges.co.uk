@@ -80,8 +80,8 @@
       "datePublished": "2026-12-17"
     }
   ],
-  "lastAuditAt": "2026-12-21T08:12:00Z",
+  "lastAuditAt": "2026-12-22T08:30:00Z",
   "auditStatus": "issues",
   "issueCount": 3,
-  "note": "No articles added. www.youtube.com is not reachable from the run environment, so no video could be verified."
+  "note": "Nothing auto-fixed; nothing new since 21 December. Needs review: 20 broken internal link pairs, YouTube verification blocked (www.youtube.com refused by the proxy, 13th run), 5 timing articles plus when-to-trim-hedges.html lacking WCA 1981 wording."
 }
