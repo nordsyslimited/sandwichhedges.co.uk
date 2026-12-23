@@ -1,10 +1,10 @@
 {
-  "lastRunAt": "2026-12-22T03:09:49Z",
+  "lastRunAt": "2026-12-23T03:09:41Z",
   "status": "failure",
   "added": 0,
   "skipped": 0,
   "failed": 3,
-  "durationSec": 90,
+  "durationSec": 60,
   "totalOnSite": 368,
   "previousStructures": [
     "procedural",
@@ -83,5 +83,5 @@
   "lastAuditAt": "2026-12-22T08:30:00Z",
   "auditStatus": "issues",
   "issueCount": 3,
-  "note": "Nothing auto-fixed; nothing new since 21 December. Needs review: 20 broken internal link pairs, YouTube verification blocked (www.youtube.com refused by the proxy, 13th run), 5 timing articles plus when-to-trim-hedges.html lacking WCA 1981 wording."
+  "note": "No videos verified: www.youtube.com does not resolve from this session (14th run). Allow it in the environment network settings."
 }
