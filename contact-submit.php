@@ -124,8 +124,8 @@ $plain = "New hedge enquiry, sandwichhedges.co.uk\n\n"
 // verified, switch from to "Sandwich Hedges <hello@sandwichhedges.co.uk>"
 // and to to "hello@sandwichhedges.co.uk".
 $payload = [
-    'from'     => 'Sandwich Hedges <onboarding@resend.dev>',
-    'to'       => ['bluebucketuk@gmail.com'],
+    'from'     => 'Sandwich Hedges <noreply@sandwichlawnmowing.co.uk>',
+    'to'       => ['nordsyslimited@gmail.com'],
     'reply_to' => $email,
     'subject'  => $subject,
     'html'     => $html,
