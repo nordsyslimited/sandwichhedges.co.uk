@@ -1,5 +1,5 @@
 {
-  "lastRunAt": "2026-12-23T03:09:41Z",
+  "lastRunAt": "2026-12-24T03:09:35Z",
   "status": "failure",
   "added": 0,
   "skipped": 0,
@@ -83,5 +83,5 @@
   "lastAuditAt": "2026-12-23T08:10:11Z",
   "auditStatus": "issues",
   "issueCount": 3,
-  "note": "No videos verified: www.youtube.com does not resolve from this session (14th run). Allow it in the environment network settings. 21 broken internal links and 5 timing articles missing WCA 1981 wording unchanged."
+  "note": "No videos verified: www.youtube.com is refused by the session network allowlist (15th run). Allow it in the environment network settings."
 }
