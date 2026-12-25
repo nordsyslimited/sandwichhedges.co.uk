@@ -39,6 +39,10 @@ touching the routine's prompt on claude.ai/code.
 If this file conflicts with the routine's prompt, this file wins - update the
 prompt to match.
 
+## Topics never to publish (owner rule, do not undo)
+
+Do not write guides about removing a hedge, digging out hedge roots, stump grinding or stump removal, or emergency and 24-hour call-outs. These services are not offered. Do not link to such a guide or suggest hedge removal as the answer. If a hedge is beyond saving, cover renovation, gap filling or replanting instead. Keep the slugs of withdrawn guides in `config/ingestion.json` so they are not written again.
+
 ## Hard requirements (P1 - must be in every article)
 
 ### 1. Match the existing page anatomy exactly
