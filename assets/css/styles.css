@@ -950,3 +950,8 @@ div.service-card-body span.service-card-tag{color:#9c4a27!important;opacity:1!im
 ul.nav-links span{background-color:#857040!important;background-image:none!important}
 div.split a.btn.btn-whatsapp{background-color:#17833f!important;background-image:none!important}
 div.article-callout.article-callout--warn h4{color:#9c4a27!important;opacity:1!important}
+
+/* narrow-fix */
+@media(max-width:860px){table{max-width:100%}td,th{overflow-wrap:break-word}}
+@media(max-width:480px){table{display:block;overflow-x:auto}table th,table td{padding-left:7px!important;padding-right:7px!important;font-size:.88rem}.btn,.button,.card a,.panel a,.feature a,.contact-card a{white-space:normal!important;max-width:100%;overflow-wrap:anywhere}.card,.panel,.feature,.contact-card,.contact-card *{min-width:0}}
+/* end narrow-fix */
