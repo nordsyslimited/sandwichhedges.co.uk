@@ -80,8 +80,8 @@
       "datePublished": "2026-12-17"
     }
   ],
-  "lastAuditAt": "2026-12-24T08:10:22Z",
+  "lastAuditAt": "2026-12-25T08:10:14Z",
   "auditStatus": "issues",
-  "issueCount": 3,
-  "note": "No videos verified: www.youtube.com is refused by the session network allowlist (16th run). Nothing added or invented."
+  "issueCount": 2,
+  "note": "Broken internal links now cleared. Videos unverified: www.youtube.com refused by session network allowlist (16th run). 5 timing articles still lack WCA 1981 wording."
 }
