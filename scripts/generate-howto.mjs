@@ -117,7 +117,7 @@ function page(entry) {
     <article class="article">
       <div class="article-meta">
         <span>${entry.updatedLabel}</span>
-        <span>By Richard &amp; the Sandwich Hedges &amp; Tree Services team</span>
+        <span>By the Sandwich Hedges &amp; Tree Services team</span>
       </div>
 
       <div class="article-hero">
@@ -174,7 +174,7 @@ ${relatedHtml}
       <div class="footer-col">
         <h4>Company</h4>
         <ul>
-          <li><a href="../about.html">About Richard</a></li>
+          <li><a href="../about.html">About us</a></li>
           <li><a href="index.html">How-to guides</a></li>
           <li><a href="../gallery.html">Gallery</a></li>
           <li><a href="../contact.html">Contact</a></li>

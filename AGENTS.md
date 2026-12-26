@@ -73,7 +73,7 @@ See `TEMPLATES/how-to.md` for the full nightly-routine contract. Summary for
 any hand edit:
 
 1. Page hero with eyebrow, `<h1>`, lede, article-meta ("Updated Month YYYY" +
-   "By Richard & the Sandwich Hedges & Tree Services team").
+   "By the Sandwich Hedges & Tree Services team").
 2. The nesting-season / legal callout (`.article-callout--warn`) wherever
    timing is discussed - this site's equivalent of a safety box.
 3. Month-by-month or numbered sections with short supporting paragraphs.

@@ -44,7 +44,7 @@ Existing filter categories: `timing`, `species`, `conifers`, `restoration`, `wil
 - **Phone:** 07763 100 477
 - **Receptionist:** 07888 868590
 - **Email:** hello@sandwichhedges.co.uk
-- **WhatsApp:** wa.me/447449303889
+- **WhatsApp:** wa.me/447763100477
 - **Contact form:** `contact.html` POSTs to `/contact-submit.php`, which validates and sends the enquiry via the Resend API to `hello@sandwichhedges.co.uk`. Redirects to `/thanks.html` on success, or `/contact.html?status=invalid|error` on failure. All fields required; the form also captures whether the customer has WhatsApp.
 
 ### Form setup
