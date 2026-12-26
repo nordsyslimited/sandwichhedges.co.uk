@@ -1,10 +1,10 @@
 {
-  "lastRunAt": "2026-12-25T03:09:35Z",
+  "lastRunAt": "2026-12-26T03:12:00Z",
   "status": "failure",
   "added": 0,
   "skipped": 0,
   "failed": 3,
-  "durationSec": 90,
+  "durationSec": 120,
   "totalOnSite": 368,
   "previousStructures": [
     "procedural",
@@ -83,5 +83,5 @@
   "lastAuditAt": "2026-12-25T08:10:14Z",
   "auditStatus": "issues",
   "issueCount": 2,
-  "note": "Broken internal links now cleared. Videos unverified: www.youtube.com refused by session network allowlist (16th run). 5 timing articles still lack WCA 1981 wording."
+  "note": "No articles added. www.youtube.com refused by session network allowlist (17th run), so videos could not be verified."
 }
