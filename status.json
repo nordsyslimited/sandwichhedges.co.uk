@@ -80,8 +80,8 @@
       "datePublished": "2026-12-17"
     }
   ],
-  "lastAuditAt": "2026-12-25T08:10:14Z",
+  "lastAuditAt": "2026-12-26T08:10:16Z",
   "auditStatus": "issues",
   "issueCount": 2,
-  "note": "No articles added. www.youtube.com refused by session network allowlist (17th run), so videos could not be verified."
+  "note": "Nothing auto-fixed. YouTube unreachable from session network allowlist (17th run), videos unverified. 5 timing articles still lack WCA 1981 callout."
 }
