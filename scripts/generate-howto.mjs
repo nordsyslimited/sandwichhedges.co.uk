@@ -149,7 +149,6 @@ ${relatedHtml}
         <div class="footer-brand">Sandwich Hedges &amp; Tree Services</div>
         <p class="footer-tagline">A proper haircut for your hedges. Sandwich, Deal and the villages of East Kent, trimmed by your neighbours.</p>
         <p class="footer-phone">📞 07763 100 477</p>
-        <p style="font-size:0.9rem; margin-top:0.25rem;">Receptionist · 07888 868590</p>
       </div>
       <div class="footer-col">
         <h4>Services</h4>
