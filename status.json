@@ -80,8 +80,8 @@
       "datePublished": "2026-12-17"
     }
   ],
-  "lastAuditAt": "2026-12-28T08:20:00Z",
+  "lastAuditAt": "2026-12-29T08:20:00Z",
   "auditStatus": "issues",
   "issueCount": 2,
-  "note": "Nothing auto-fixed. YouTube unreachable from session network allowlist (19th run), videos unverified. 5 timing articles still lack WCA 1981 callout."
+  "note": "Nothing auto-fixed. YouTube unreachable from session network allowlist (20th run), videos unverified. 5 timing articles still lack WCA 1981 callout."
 }
