@@ -52,3 +52,4 @@ User-agent: YouBot
 Allow: /
 
 Sitemap: https://sandwichhedges.co.uk/sitemap.xml
+Sitemap: https://sandwichhedges.co.uk/shop/sitemap.xml

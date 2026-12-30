@@ -1,0 +1,5 @@
+<IfModule mod_headers.c>
+<Files "basket-templates.html">
+Header set X-Robots-Tag "noindex"
+</Files>
+</IfModule>

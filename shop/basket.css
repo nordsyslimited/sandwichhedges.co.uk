@@ -1,0 +1,10 @@
+.basket-link{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:.4rem 1.1rem;border:2px solid var(--tar);border-radius:99px;background:var(--paper);color:var(--tar);font-weight:700;text-decoration:none;white-space:nowrap}
+.page-head .basket-link{margin:.8rem .6rem 0 0}
+.basket-link:hover{background:var(--sand-2)}
+.basket-link .snipcart-items-count{font-variant-numeric:tabular-nums}
+.basket-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.6rem 1rem;margin-bottom:1rem}
+.basket-bar .crumb{margin:0}
+.snipcart-add-item:disabled{background:var(--sand-2);color:var(--ink-soft);border-color:var(--line);cursor:not-allowed}
+#snipcart .snipcart-modal__container{z-index:9000}
+#snipcart .basket-seller{margin:1rem 0 0;font-size:.9rem;line-height:1.5;color:#4a4339}
+#snipcart{--color-default:#262019;--bgColor-buttonPrimary:#262019;--bgColor-buttonPrimary-hover:#40372c;--color-buttonPrimary:#fff;--color-link:#262019;--color-link-hover:#40372c}
