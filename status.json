@@ -80,8 +80,8 @@
       "datePublished": "2026-12-17"
     }
   ],
-  "lastAuditAt": "2026-12-30T08:20:00Z",
+  "lastAuditAt": "2026-12-31T08:10:43Z",
   "auditStatus": "issues",
-  "issueCount": 2,
-  "note": "Nothing auto-fixed. YouTube unreachable from session network allowlist (21st run), videos unverified. 5 timing articles still lack WCA 1981 callout."
+  "issueCount": 4,
+  "note": "Nothing auto-fixed. YouTube unreachable (22nd run), videos unverified. 5 timing articles lack WCA 1981 callout. New: NordSys Ltd named on about/privacy/shop pages (conflicts with public-copy rule); 130 shop pages not in sitemap."
 }
