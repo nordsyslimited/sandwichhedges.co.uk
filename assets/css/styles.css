@@ -160,7 +160,7 @@ p { margin: 0 0 1em; }
   display: inline-flex;
   align-items: center;
   gap: 0.2rem;
-  background: #25D366;
+  background: #157a3c;
   color: #fff;
   border: 1px solid transparent;
   padding: 0.7rem 1.2rem;
@@ -955,3 +955,4 @@ div.article-callout.article-callout--warn h4{color:#9c4a27!important;opacity:1!i
 @media(max-width:860px){table{max-width:100%}td,th{overflow-wrap:break-word}}
 @media(max-width:480px){table{display:block;overflow-x:auto}table th,table td{padding-left:7px!important;padding-right:7px!important;font-size:.88rem}.btn,.button,.card a,.panel a,.feature a,.contact-card a{white-space:normal!important;max-width:100%;overflow-wrap:anywhere}.card,.panel,.feature,.contact-card,.contact-card *{min-width:0}}
 /* end narrow-fix */
+.site-footer h3 { color: #fff; }

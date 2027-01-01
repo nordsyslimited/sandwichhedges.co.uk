@@ -64,8 +64,7 @@ Every page must carry:
 
 ## Images
 
-- Primary image host is the existing Zyrosite CDN (`assets.zyrosite.com`) - reuse existing CDN URLs where the topic overlaps rather than hunting for new ones.
-- Images are largely off-repo; a broken image is usually a CDN URL issue, not a missing file.
+- All pictures are in this repo, under `assets/images/`. The old website builder addresses (zyrosite) no longer work: never use them.
 
 ## How-to pattern
 
