@@ -274,13 +274,8 @@
     </div>
   </div>
 </footer>
+<script src="../assets/js/main.js"></script>
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
-<script>
-  const toggle=document.querySelector('.nav-toggle');
-  const menu=document.getElementById('primary-menu');
-  if(toggle&&menu){toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!open));menu.classList.toggle('open',!open);});}
-  document.querySelectorAll('.nav-dropdown > button').forEach(btn=>{btn.addEventListener('click',()=>{btn.parentElement.classList.toggle('open');});});
-</script>
 <script src="/assets/js/analytics.js?v=20261008" defer></script>
 <script src="https://inbox.nordsys.co.uk/webchat/widget.js" data-privacy="/privacy.html" data-remember="/chat-remember.php" defer></script></body>
 </html>
